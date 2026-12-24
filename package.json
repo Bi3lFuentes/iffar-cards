@@ -2,6 +2,12 @@
   "name": "iffar-cards",
   "private": true,
   "version": "3.0.0",
+  "description": "Offline-first study PWA: spaced-repetition flashcards, question bank and timed mock exams",
+  "homepage": "https://bi3lfuentes.github.io/iffar-cards/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bi3lFuentes/iffar-cards.git"
+  },
   "type": "module",
   "engines": {
     "node": ">=22.18"
