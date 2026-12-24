@@ -1,0 +1,805 @@
+titulo: Simulado 3
+texto_titulo: Dados que conversam
+texto: |-
+  Durante muito tempo, a transparência pública foi entendida como a obrigação de publicar documentos. Bastava disponibilizar relatórios em formato de imagem, muitas vezes ilegíveis, para que o dever estivesse cumprido. Hoje se sabe que publicar não é o mesmo que informar: um dado só é verdadeiramente público quando pode ser encontrado, compreendido e reutilizado por quem dele precisa.
+
+  É nesse ponto que entram os dados abertos. Planilhas em formatos legíveis por máquina, interfaces de programação documentadas e licenças que permitem o reúso transformam informações dispersas em matéria-prima para pesquisadores, jornalistas e desenvolvedores. Um aplicativo que cruza horários de ônibus com a localização das escolas, por exemplo, só existe porque alguém, em algum órgão, decidiu publicar esses dados de forma organizada.
+
+  Essa abertura, contudo, não dispensa cuidados. Ao lado do direito de acesso à informação, há o direito à proteção dos dados pessoais, e os dois precisam conviver. Publicar a lista de matrículas de uma escola com nomes, endereços e condições de saúde dos estudantes não seria transparência, mas exposição. Por isso, as equipes técnicas precisam conhecer não apenas as ferramentas, mas também as normas que delimitam o que pode e o que não pode ser divulgado.
+
+  Há ainda um desafio menos discutido: a qualidade. Dados desatualizados, incompletos ou contraditórios produzem conclusões equivocadas, e a responsabilidade por elas recai, muitas vezes, sobre quem os publicou. Manter um conjunto de dados exige rotinas, documentação e pessoas dedicadas; não se trata de uma tarefa que se conclui com um clique.
+
+  Se a primeira geração da transparência se preocupou em mostrar, a atual se preocupa em fazer os dados conversarem entre si e com a sociedade. Para isso, não bastam boas intenções: são necessários profissionais capazes de unir técnica, ética e compromisso com o interesse público. Quando isso acontece, o Estado deixa de apenas prestar contas e passa a oferecer, de fato, conhecimento.
+questoes:
+- mat: POR
+  tema: Interpretação
+  enunciado: |-
+    Considere as afirmações sobre o texto:
+
+    I. Segundo o autor, a publicação de documentos em formato de imagem é suficiente para garantir a transparência pública.
+
+    II. O texto afirma que o direito de acesso à informação e o direito à proteção de dados pessoais devem conviver.
+
+    III. Para o autor, a manutenção de dados abertos de qualidade é uma tarefa contínua, que exige rotinas e pessoas.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas II e III.
+    C: Apenas I e III.
+    D: I, II e III.
+  gab: B
+  com: 'I está incorreta: o autor diz que essa era a visão antiga e que “publicar não é o mesmo que informar”. II: 3º parágrafo (“os dois precisam conviver”). III: 4º parágrafo (“não se trata de uma tarefa que se conclui com um clique”).'
+- mat: POR
+  tema: Conectivos
+  enunciado: 'No trecho “Essa abertura, **contudo**, não dispensa cuidados”, o conectivo destacado introduz uma relação de:'
+  alt:
+    A: conclusão em relação ao parágrafo anterior.
+    B: explicação do que foi dito antes.
+    C: condição para que a abertura ocorra.
+    D: oposição em relação às vantagens apresentadas no parágrafo anterior.
+  gab: D
+  com: '“Contudo” é conjunção adversativa (= porém, todavia, entretanto). Depois de apresentar os benefícios dos dados abertos, o autor introduz uma ressalva: a abertura exige cuidados.'
+- mat: POR
+  tema: Referência e coesão
+  enunciado: 'No trecho “um dado só é verdadeiramente público quando pode ser encontrado, compreendido e reutilizado por quem **dele** precisa”, o termo destacado retoma:'
+  alt:
+    A: “um dado”.
+    B: “quem”.
+    C: “o dever”.
+    D: “transparência pública”.
+  gab: A
+  com: '“Dele” (de + ele) retoma “um dado”: quem precisa do dado. É um caso de coesão referencial anafórica, com o pronome exigido pela regência de “precisar de”.'
+- mat: POR
+  tema: Crase
+  enunciado: Assinale a alternativa em que o acento grave indicativo de crase deve ser mantido obrigatoriamente.
+  alt:
+    A: “O acesso à informação é um direito.” → se “informação” fosse substituída por “dados”, a crase permaneceria.
+    B: Fez referência à esta norma.
+    C: A equipe dedicou-se àquela rotina de atualização dos dados.
+    D: O aplicativo funciona de segunda à sexta.
+  gab: C
+  com: '“Dedicar-se a” + “aquela” = àquela (obrigatória). A: diante de masculino plural seria “aos dados” — a crase não permanece. B: não há crase antes de “esta”. D: em “de segunda a sexta”, o “a” é só preposição (sem artigo, porque “de” também não tem artigo: “de… a”); com artigo seria “da segunda à sexta”.'
+- mat: POR
+  tema: Regência verbal
+  enunciado: Assinale a alternativa que está de acordo com a norma-padrão quanto à regência verbal.
+  alt:
+    A: Os desenvolvedores preferem mais os dados abertos do que os relatórios em imagem.
+    B: A equipe técnica assistiu à apresentação sobre a nova API.
+    C: A publicação indevida implica em responsabilização dos servidores.
+    D: O pesquisador aspirava o cargo de coordenador do projeto.
+  gab: B
+  com: '“Assistir” no sentido de ver é transitivo indireto (assistir a algo): “assistiu à apresentação”. “Preferir” não aceita “mais” nem “do que” (preferir A a B). “Implicar” (acarretar) é transitivo direto, sem “em”. “Aspirar” (desejar) exige “a”: aspirava ao cargo.'
+- mat: POR
+  tema: Concordância verbal
+  enunciado: |-
+    Considere as frases:
+
+    I. Publicam-se, no portal, os dados das matrículas.
+
+    II. Precisa-se de profissionais que unam técnica e ética.
+
+    III. Mais de um servidor participaram da atualização dos dados.
+
+    Está(ão) de acordo com a norma-padrão quanto à concordância verbal:
+  alt:
+    A: Apenas I.
+    B: Apenas III.
+    C: Apenas II e III.
+    D: Apenas I e II.
+  gab: D
+  com: 'I: voz passiva sintética; o verbo concorda com o sujeito “os dados” (= os dados são publicados). II: “se” índice de indeterminação do sujeito com verbo transitivo indireto; o verbo fica no singular. III: com “mais de um”, o verbo fica normalmente no singular (“mais de um servidor participou”).'
+- mat: POR
+  tema: Pontuação
+  enunciado: 'No trecho “Um aplicativo que cruza horários de ônibus com a localização das escolas, **por exemplo**, só existe porque alguém […] decidiu publicar esses dados”, as vírgulas que isolam a expressão destacada são empregadas porque:'
+  alt:
+    A: isolam expressão explicativa intercalada na oração.
+    B: separam o sujeito do verbo, o que é obrigatório em sujeitos longos.
+    C: indicam a omissão de um verbo (zeugma).
+    D: separam orações coordenadas assindéticas.
+  gab: A
+  com: Expressões explicativas ou exemplificativas (por exemplo, isto é, ou seja) intercaladas são isoladas por vírgulas. A vírgula nunca separa o sujeito do verbo por ser longo; aqui, há duas vírgulas, isolando a intercalação.
+- mat: POR
+  tema: Classes de palavras – o "se"
+  enunciado: Assinale a alternativa em que o vocábulo “se” é pronome apassivador.
+  alt:
+    A: “Os servidores se queixaram da falta de pessoal para manter os dados.”
+    B: “Se a primeira geração da transparência se preocupou em mostrar […]” (primeira ocorrência)
+    C: Divulgam-se os relatórios anuais no portal.
+    D: “não se trata de uma tarefa que se conclui com um clique” (primeira ocorrência)
+  gab: C
+  com: 'Em C, há verbo transitivo direto + se, com sujeito “os relatórios” (= os relatórios são divulgados): pronome apassivador, e o verbo concorda no plural. Em A, “queixar-se” é verbo essencialmente pronominal: o “se” é parte integrante do verbo. Em B, a primeira ocorrência é conjunção condicional (= caso). Em D, “trata-se de” tem “se” índice de indeterminação do sujeito (verbo transitivo indireto, que fica no singular).'
+- mat: POR
+  tema: Morfologia – classe e sentido
+  enunciado: 'No trecho “o Estado deixa de **apenas** prestar contas e passa a oferecer, **de fato**, conhecimento”, as expressões destacadas são, respectivamente:'
+  alt:
+    A: adjetivo e locução adjetiva.
+    B: conjunção e locução conjuntiva.
+    C: preposição e locução prepositiva.
+    D: advérbio (de exclusão) e locução adverbial (de afirmação).
+  gab: D
+  com: “Apenas” (= somente) é palavra denotativa de exclusão, classificada tradicionalmente como advérbio. “De fato” (= realmente) é locução adverbial de afirmação.
+- mat: POR
+  tema: Reescrita
+  enunciado: Assinale a alternativa que reescreve o período “Dados desatualizados, incompletos ou contraditórios produzem conclusões equivocadas” sem alterar seu sentido e com correção gramatical.
+  alt:
+    A: Conclusões equivocadas produzem dados desatualizados, incompletos ou contraditórios.
+    B: Conclusões equivocadas são produzidas por dados desatualizados, incompletos ou contraditórios.
+    C: Conclusões equivocadas é produzida por dados desatualizados, incompletos ou contraditórios.
+    D: Dados desatualizados, incompletos e contraditórios, produziram conclusões equivocadas.
+  gab: B
+  com: 'Transposição para a voz passiva analítica: o objeto “conclusões equivocadas” vira sujeito e o verbo “ser” fica no mesmo tempo (presente: são produzidas). A inverte o sentido; C tem erro de concordância; D muda o tempo verbal, troca “ou” por “e” e separa o sujeito do verbo por vírgula.'
+- mat: LEG
+  tema: CF – Relações internacionais
+  enunciado: 'De acordo com o art. 4º da Constituição Federal, a República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelos seguintes princípios:'
+  alt:
+    A: prevalência dos direitos humanos, autodeterminação dos povos e concessão de asilo político.
+    B: soberania, cidadania e pluralismo político.
+    C: construção de uma sociedade livre, justa e solidária e erradicação da pobreza.
+    D: intervenção humanitária, extradição de nacionais e livre circulação de capitais.
+  gab: A
+  com: 'Art. 4º: independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos e concessão de asilo político. B traz fundamentos (art. 1º); C, objetivos (art. 3º).'
+- mat: LEG
+  tema: CF – Servidor em mandato eletivo
+  enunciado: 'Segundo o art. 38 da Constituição Federal, ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplica-se a seguinte disposição:'
+  alt:
+    A: investido no mandato de Prefeito, será afastado do cargo, sendo-lhe vedado optar pela remuneração do cargo efetivo.
+    B: investido no mandato de Vereador, será sempre afastado do cargo, independentemente da compatibilidade de horários.
+    C: investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração.
+    D: tratando-se de mandato eletivo federal, permanecerá no exercício do cargo, acumulando as remunerações.
+  gab: C
+  com: 'Art. 38, II. Mandato federal, estadual ou distrital: afastamento (I). Vereador: havendo compatibilidade de horários, recebe as vantagens do cargo sem prejuízo do subsídio; não havendo, aplica-se a regra do Prefeito (III).'
+- mat: LEG
+  tema: CF – Princípios do ensino
+  enunciado: |-
+    Analise as assertivas sobre os princípios do ensino previstos no art. 206 da Constituição Federal:
+
+    I. Igualdade de condições para o acesso e permanência na escola.
+
+    II. Gratuidade do ensino público em estabelecimentos oficiais.
+
+    III. Gestão democrática do ensino público, na forma da lei.
+
+    IV. Ingresso dos profissionais da educação escolar das redes públicas exclusivamente por concurso público de provas e títulos.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I e II.
+    B: Apenas I, II e III.
+    C: Apenas II, III e IV.
+    D: I, II, III e IV.
+  gab: D
+  com: 'Todos estão no art. 206 (incisos I, IV, VI e V). Os demais princípios: liberdade de aprender e ensinar; pluralismo de ideias; padrão de qualidade; piso salarial nacional; e garantia do direito à educação e à aprendizagem ao longo da vida.'
+- mat: LEG
+  tema: CF – Organização dos sistemas de ensino
+  enunciado: 'Conforme o art. 211 da Constituição Federal, os Municípios atuarão prioritariamente:'
+  alt:
+    A: no ensino médio e na educação superior.
+    B: no ensino fundamental e na educação infantil.
+    C: no ensino fundamental e no ensino médio.
+    D: na educação superior e na educação profissional.
+  gab: B
+  com: Art. 211, §2º. Os Estados e o DF atuam prioritariamente no ensino fundamental e médio (§3º). A União organiza o sistema federal e exerce função redistributiva e supletiva (§1º).
+- mat: LEG
+  tema: Lei 8.112 – Concessões
+  enunciado: 'Nos termos da Lei nº 8.112/1990, sem qualquer prejuízo, o servidor poderá ausentar-se do serviço por:'
+  alt:
+    A: oito dias consecutivos em razão de casamento.
+    B: três dias para doação de sangue.
+    C: cinco dias em razão de falecimento de irmão.
+    D: quinze dias para alistamento eleitoral.
+  gab: A
+  com: 'Art. 97: 1 dia para doação de sangue; até 2 dias para alistamento ou recadastramento eleitoral; 8 dias consecutivos por casamento; 8 dias consecutivos por falecimento do cônjuge, companheiro, pais, madrasta ou padrasto, filhos, enteados, menor sob guarda ou tutela e irmãos.'
+- mat: LEG
+  tema: Lei 8.112 – Acumulação e rito sumário
+  enunciado: Sobre a acumulação ilegal de cargos na Lei nº 8.112/1990, assinale a alternativa correta.
+  alt:
+    A: A acumulação ilegal é apurada exclusivamente por sindicância, cujo resultado máximo é a advertência.
+    B: Detectada a acumulação ilegal, o servidor será imediatamente demitido, sem direito a opção.
+    C: A acumulação de cargos é sempre permitida quando houver compatibilidade de horários, independentemente da natureza dos cargos.
+    D: A opção pelo servidor até o último dia de prazo para defesa configurará sua boa-fé, hipótese em que se converterá automaticamente em pedido de exoneração do outro cargo.
+  gab: D
+  com: Art. 133, §5º. O servidor é notificado para optar em 10 dias; se não optar, instaura-se procedimento sumário. A acumulação só é lícita nas hipóteses constitucionais e com compatibilidade de horários (art. 118).
+- mat: LEG
+  tema: Lei 8.112 – Vacância e exoneração
+  enunciado: De acordo com a Lei nº 8.112/1990, assinale a alternativa INCORRETA.
+  alt:
+    A: A vacância do cargo público decorrerá, entre outras hipóteses, de exoneração, demissão, promoção, readaptação, aposentadoria e falecimento.
+    B: A exoneração de cargo efetivo dar-se-á a pedido do servidor ou de ofício.
+    C: A exoneração de ofício é uma penalidade disciplinar aplicada ao servidor que comete infração grave.
+    D: Será exonerado de ofício o servidor que, tendo tomado posse, não entrar em exercício no prazo estabelecido.
+  gab: C
+  com: Exoneração NÃO é penalidade; ocorre de ofício quando não satisfeitas as condições do estágio probatório ou quando o servidor empossado não entra em exercício (art. 34). A penalidade correspondente a infração grave é a demissão (art. 132).
+- mat: LEG
+  tema: Lei 8.112 – Responsabilidades
+  enunciado: |-
+    Considerando as responsabilidades do servidor na Lei nº 8.112/1990, analise as assertivas e assinale V ou F.
+
+    ( ) As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si.
+
+    ( ) A absolvição criminal por falta de provas afasta a responsabilidade administrativa.
+
+    ( ) A obrigação de reparar o dano estende-se aos sucessores e contra eles será executada, até o limite do valor da herança recebida.
+
+    ( ) Nenhum servidor poderá ser responsabilizado civil, penal ou administrativamente por dar ciência à autoridade superior de informação concernente à prática de crimes ou improbidade.
+
+    A ordem correta, de cima para baixo, é:
+  alt:
+    A: V – V – V – F
+    B: V – F – V – V
+    C: F – F – V – V
+    D: V – F – F – V
+  gab: B
+  com: Art. 125 (V). A responsabilidade administrativa só é afastada por absolvição que negue a existência do fato ou sua autoria (art. 126); falta de provas não basta (F). Art. 122, §3º (V). Art. 126-A (V).
+- mat: LEG
+  tema: Lei 9.784 – Motivação
+  enunciado: 'Segundo a Lei nº 9.784/1999, os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando, EXCETO:'
+  alt:
+    A: se tratar de mero despacho de encaminhamento interno, sem conteúdo decisório.
+    B: neguem, limitem ou afetem direitos ou interesses.
+    C: decidam processos administrativos de concurso ou seleção pública.
+    D: importem anulação, revogação, suspensão ou convalidação de ato administrativo.
+  gab: A
+  com: B, C e D estão no rol do art. 50 (incisos I, III e VIII). Despachos de mero expediente, sem conteúdo decisório, não estão entre as hipóteses de motivação obrigatória.
+- mat: LEG
+  tema: Lei 9.784 – Competência e interessados
+  enunciado: De acordo com a Lei nº 9.784/1999, assinale a alternativa correta.
+  alt:
+    A: Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de maior grau hierárquico.
+    B: São capazes, para fins de processo administrativo, os maiores de dezesseis anos, ressalvada previsão especial em ato normativo próprio.
+    C: A avocação de competência atribuída a órgão hierarquicamente superior é permitida a qualquer tempo, sem necessidade de justificativa.
+    D: A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos.
+  gab: D
+  com: Art. 11. O processo começa perante a autoridade de MENOR grau hierárquico (art. 17) — A errada. Capazes são os maiores de 18 anos (art. 10) — B errada. A avocação é temporária, excepcional, por motivos relevantes justificados, de competência de órgão hierarquicamente INFERIOR (art. 15) — C errada.
+- mat: LEG
+  tema: Decreto 1.171 – Vedações
+  enunciado: 'De acordo com o Código de Ética do Servidor Público Civil do Poder Executivo Federal, é vedado ao servidor público, EXCETO:'
+  alt:
+    A: usar do cargo ou função para obter qualquer favorecimento, para si ou para outrem.
+    B: deixar de utilizar os avanços técnicos e científicos ao seu alcance ou do seu conhecimento para atendimento do seu mister.
+    C: resistir a todas as pressões de superiores hierárquicos, de contratantes e interessados que visem obter quaisquer favores, benesses ou vantagens indevidas.
+    D: pleitear, solicitar ou receber qualquer tipo de ajuda financeira, gratificação ou vantagem para o cumprimento da sua missão.
+  gab: C
+  com: Resistir a pressões que visem obter favores indevidos é um DEVER (inciso XIV, alínea “i”), não uma vedação. A, B e D estão entre as vedações do inciso XV.
+- mat: LEG
+  tema: Lei 8.429 – Dolo e agente público
+  enunciado: |-
+    Considerando a Lei nº 8.429/1992, com a redação dada pela Lei nº 14.230/2021, analise as assertivas:
+
+    I. Reputa-se agente público, para os efeitos da lei, inclusive aquele que exerce função transitoriamente e sem remuneração.
+
+    II. O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade.
+
+    III. O rol de condutas do art. 11 (atos que atentam contra os princípios da administração) passou a ser exemplificativo, admitindo qualquer outra conduta contrária aos princípios.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas I e II.
+    C: Apenas II e III.
+    D: I, II e III.
+  gab: B
+  com: 'I: art. 2º. II: art. 1º, §3º. III errada: com a reforma de 2021, o art. 11 passou a exigir que a conduta se enquadre em um dos incisos (“caracterizada por uma das seguintes condutas”) — rol taxativo.'
+- mat: LEG
+  tema: Lei 11.892 – Composição da Rede e objetivos
+  enunciado: 'Segundo a Lei nº 11.892/2008, é objetivo dos Institutos Federais ministrar educação profissional técnica de nível médio:'
+  alt:
+    A: exclusivamente na forma subsequente, para quem já concluiu o ensino médio.
+    B: preferencialmente a distância, para atender às regiões mais afastadas dos campi.
+    C: apenas para jovens de 15 a 17 anos, vedada a oferta para a educação de jovens e adultos.
+    D: prioritariamente na forma de cursos integrados, para os concluintes do ensino fundamental e para o público da educação de jovens e adultos.
+  gab: D
+  com: Art. 7º, I. A integração ao ensino médio é a forma prioritária, mas não exclusiva; a lei inclui expressamente o público da EJA.
+- mat: LEG
+  tema: Regimento e PDI do IFFar
+  enunciado: Considerando o Regimento Geral e o PDI 2019–2026 do Instituto Federal Farroupilha, assinale a alternativa correta.
+  alt:
+    A: O Colégio de Dirigentes é composto pelo Reitor, pelos Pró-Reitores e pelos Diretores-Gerais dos campi, e tem caráter consultivo.
+    B: O IFFar foi criado a partir da integração do CEFET de Bento Gonçalves e da Escola Agrotécnica Federal de Sertão.
+    C: A Ouvidoria é órgão deliberativo, cujo titular é eleito pelo Conselho Superior para mandato de quatro anos.
+    D: Os campi do IFFar são dirigidos por Pró-Reitores, aos quais se vinculam as diretorias de ensino e de administração.
+  gab: A
+  com: Arts. 12 e 13 do Regimento. O IFFar resultou do CEFET de São Vicente do Sul e da Escola Agrotécnica Federal de Alegrete (B errada; Bento Gonçalves e Sertão formaram o IFRS). A Ouvidoria é órgão de apoio, exercido por Ouvidor indicado pela autoridade máxima (art. 80) (C errada). Os campi são dirigidos por Diretores-Gerais (art. 83) (D errada).
+- mat: LEG
+  tema: LDB – Carga horária e educação especial
+  enunciado: De acordo com a Lei nº 9.394/1996 (LDB), assinale a alternativa correta.
+  alt:
+    A: A carga horária mínima anual da educação básica, nos níveis fundamental e médio, é de 600 horas, distribuídas por no mínimo 180 dias letivos.
+    B: A educação especial é oferecida exclusivamente em escolas especiais, vedada a matrícula na rede regular.
+    C: A educação especial é modalidade de educação escolar oferecida preferencialmente na rede regular de ensino, para educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação.
+    D: O ensino fundamental obrigatório tem duração de oito anos, iniciando-se aos sete anos de idade.
+  gab: C
+  com: Art. 58. A carga mínima anual é de 800 horas no ensino fundamental e de **1.000 horas no ensino médio** (redação da Lei 14.945/2024), em no mínimo 200 dias de efetivo trabalho escolar (art. 24, I) — A errada. O ensino fundamental tem 9 anos e começa aos 6 anos (art. 32) — D errada.
+- mat: ESP
+  tema: Python – type hints
+  enunciado: |-
+    Considere o código, executado em Python 3.12:
+
+    ```python
+    def media(notas: list[float]) -> float:
+        return sum(notas) / len(notas)
+
+    print(media([7, 8, 9]), media((10, 6)))
+    ```
+
+    Assinale a alternativa correta.
+  alt:
+    A: Ocorre `TypeError` na segunda chamada, pois foi passada uma tupla onde a anotação pede `list[float]`.
+    B: Ocorre `TypeError` na primeira chamada, pois foram passados inteiros onde a anotação pede `float`.
+    C: O código imprime `8 8`, pois o retorno é convertido para `int` quando possível.
+    D: O código imprime `8.0 8.0`, pois as anotações de tipo não são verificadas em tempo de execução.
+  gab: D
+  com: 'Type hints são metadados para ferramentas (mypy, IDEs); o interpretador não os impõe. A divisão `/` sempre retorna float: 24/3 = 8.0 e 16/2 = 8.0. Um verificador estático apontaria a tupla na segunda chamada, mas a execução segue normalmente.'
+- mat: ESP
+  tema: Python – *args e **kwargs
+  enunciado: |-
+    Qual é a saída do código abaixo?
+
+    ```python
+    def f(a, b=2, *args, c=3, **kw):
+        return a + b + c + sum(args) + len(kw)
+
+    print(f(1), f(1, 1, 1, 1), f(1, c=0, x=9, y=8))
+    ```
+  alt:
+    A: 6 8 6
+    B: 6 7 5
+    C: 6 6 5
+    D: 7 7 5
+  gab: B
+  com: 'f(1): 1 + 2 + 3 = 6. f(1, 1, 1, 1): a=1, b=1, args=(1, 1), c=3 → 1 + 1 + 3 + 2 = 7. f(1, c=0, x=9, y=8): a=1, b=2, c=0, kw={‘x’: 9, ‘y’: 8} → 1 + 2 + 0 + 0 + len(kw) = 2 → 5. `c` só pode ser passado por nome, pois vem depois de `*args`.'
+- mat: ESP
+  tema: Python – listas aninhadas
+  enunciado: |-
+    Considere o código:
+
+    ```python
+    m1 = [[0] * 3] * 2
+    m2 = [[0] * 3 for _ in range(2)]
+    m1[0][1] = 5
+    m2[0][1] = 5
+    print(m1, m2)
+    ```
+
+    A saída é:
+  alt:
+    A: '[[0, 5, 0], [0, 5, 0]] [[0, 5, 0], [0, 0, 0]]'
+    B: '[[0, 5, 0], [0, 0, 0]] [[0, 5, 0], [0, 0, 0]]'
+    C: '[[0, 5, 0], [0, 5, 0]] [[0, 5, 0], [0, 5, 0]]'
+    D: '[[5, 5, 5], [0, 0, 0]] [[0, 5, 0], [0, 0, 0]]'
+  gab: A
+  com: '`[[0] * 3] * 2` cria uma lista com DUAS referências para a MESMA lista interna; alterar uma linha altera “as duas”. A comprehension cria uma lista interna nova a cada iteração, então as linhas são independentes.'
+- mat: ESP
+  tema: Python – herança e super()
+  enunciado: |-
+    Qual é a saída do código abaixo?
+
+    ```python
+    class A:
+        def ola(self):
+            return "A"
+
+    class B(A):
+        def ola(self):
+            return "B" + super().ola()
+
+    class C(A):
+        def ola(self):
+            return "C" + super().ola()
+
+    class D(B, C):
+        pass
+
+    print(D().ola(), [k.__name__ for k in D.__mro__][:3])
+    ```
+  alt:
+    A: '`BA [''D'', ''B'', ''A'']`'
+    B: '`BCA [''D'', ''C'', ''B'']`'
+    C: '`BCA [''D'', ''B'', ''C'']`'
+    D: '`BAC [''D'', ''B'', ''C'']`'
+  gab: C
+  com: 'A ordem de resolução de métodos (MRO, algoritmo C3) de D é D → B → C → A → object. `super()` segue o MRO da instância, não a classe-mãe “literal”: em B, `super().ola()` chama C.ola, que chama A.ola. Resultado: ‘B’ + ‘C’ + ‘A’.'
+- mat: ESP
+  tema: Python – métodos especiais
+  enunciado: |-
+    Considere a classe:
+
+    ```python
+    class Vetor:
+        def __init__(self, x, y):
+            self.x, self.y = x, y
+        def __add__(self, o):
+            return Vetor(self.x + o.x, self.y + o.y)
+        def __eq__(self, o):
+            return (self.x, self.y) == (o.x, o.y)
+        def __repr__(self):
+            return f"Vetor({self.x}, {self.y})"
+    ```
+
+    Sobre essa classe, assinale a alternativa INCORRETA.
+  alt:
+    A: '`Vetor(1, 2) + Vetor(3, 4)` produz um objeto representado como `Vetor(4, 6)`.'
+    B: '`Vetor(1, 2) == Vetor(1, 2)` resulta em True.'
+    C: '`print(Vetor(1, 2))` exibe `Vetor(1, 2)`, pois, na ausência de `__str__`, é usado `__repr__`.'
+    D: Objetos dessa classe podem ser usados como chaves de dicionário, pois toda classe que define `__eq__` recebe automaticamente um `__hash__` baseado nos atributos.
+  gab: D
+  com: 'Ao definir `__eq__` sem definir `__hash__`, o Python atribui `__hash__ = None`: a classe deixa de ser hashable e usar um objeto como chave de dict ou em set levanta `TypeError`. As demais alternativas estão corretas.'
+- mat: ESP
+  tema: Python – CSV
+  enunciado: |-
+    Um arquivo `notas.csv` contém:
+
+    ```
+    nome,nota
+    Ana,8
+    Bia,10
+    ```
+
+    Considere o código:
+
+    ```python
+    import csv
+    with open("notas.csv", newline="", encoding="utf-8") as f:
+        linhas = list(csv.DictReader(f))
+    print(len(linhas), linhas[1]["nota"] + "0", max(r["nota"] for r in linhas))
+    ```
+
+    A saída é:
+  alt:
+    A: 2 100 8
+    B: 3 100 8
+    C: 2 10 10
+    D: 2 100 10
+  gab: A
+  com: '`DictReader` usa a primeira linha como cabeçalho: restam 2 registros. Os valores são lidos como TEXTO: ‘10’ + ‘0’ = ‘100’. O `max` compara strings em ordem lexicográfica: ‘8’ > ‘10’ porque ‘8’ > ‘1’. Para comparar números, seria preciso converter com `int()` ou `float()`.'
+- mat: ESP
+  tema: Python – exceções personalizadas
+  enunciado: |-
+    Qual é a saída do código abaixo?
+
+    ```python
+    class SaldoInsuficiente(Exception):
+        pass
+
+    def sacar(saldo, valor):
+        if valor > saldo:
+            raise SaldoInsuficiente(f"faltam {valor - saldo}")
+        return saldo - valor
+
+    try:
+        sacar(100, 30)
+        sacar(50, 80)
+    except ValueError:
+        print("V")
+    except Exception as e:
+        print(type(e).__name__, e)
+    ```
+  alt:
+    A: V
+    B: SaldoInsuficiente faltam 30
+    C: Exception faltam 30
+    D: SaldoInsuficiente faltam 50
+  gab: B
+  com: 'A primeira chamada não levanta exceção. A segunda levanta `SaldoInsuficiente`, que herda de `Exception`, não de `ValueError`; por isso cai no segundo `except`. `type(e).__name__` é o nome da classe concreta, e `print(e)` mostra a mensagem: 80 − 50 = 30.'
+- mat: ESP
+  tema: Python – asyncio
+  enunciado: |-
+    Considere o código:
+
+    ```python
+    import asyncio, time
+
+    async def tarefa(n):
+        await asyncio.sleep(1)
+        return n
+
+    async def main():
+        ini = time.perf_counter()
+        r = await asyncio.gather(tarefa(1), tarefa(2), tarefa(3))
+        print(r, round(time.perf_counter() - ini))
+
+    asyncio.run(main())
+    ```
+
+    A saída esperada é:
+  alt:
+    A: '[1, 2, 3] 3'
+    B: '[3, 2, 1] 1'
+    C: '[1, 2, 3] 1'
+    D: 6 1
+  gab: C
+  com: '`gather` executa as três corrotinas concorrentemente: as esperas de 1 segundo se sobrepõem, e o tempo total é de cerca de 1 segundo. Os resultados voltam na MESMA ORDEM em que as corrotinas foram passadas, independentemente de qual termina primeiro.'
+- mat: ESP
+  tema: Ordenação
+  enunciado: 'Um algoritmo de ordenação percorre a lista repetidamente, comparando pares de elementos adjacentes e trocando-os quando estão fora de ordem, até que nenhuma troca seja necessária. Esse algoritmo é o:'
+  alt:
+    A: Bubble Sort, com complexidade O(n²) no pior caso.
+    B: Merge Sort, com complexidade O(n log n) no pior caso.
+    C: Quick Sort, com complexidade O(n) no melhor caso.
+    D: Selection Sort, que é estável e O(n) no melhor caso.
+  gab: A
+  com: 'Trocas entre vizinhos até não haver mais trocas definem o Bubble Sort: O(n²) no pior e no caso médio, O(n) no melhor caso (lista já ordenada, com a verificação de “nenhuma troca”). Selection Sort não é estável e é sempre O(n²).'
+- mat: ESP
+  tema: Padrões – Decorator e Singleton
+  enunciado: |-
+    Considere o código:
+
+    ```python
+    class Config:
+        _instancia = None
+        def __new__(cls):
+            if cls._instancia is None:
+                cls._instancia = super().__new__(cls)
+            return cls._instancia
+
+    a, b = Config(), Config()
+    print(a is b)
+    ```
+
+    O código implementa o padrão \_\_\_\_\_\_ e imprime \_\_\_\_\_\_.
+
+    Assinale a alternativa que preenche, correta e respectivamente, as lacunas.
+  alt:
+    A: Factory Method – False
+    B: Prototype – True
+    C: Singleton – True
+    D: Singleton – False
+  gab: C
+  com: '`__new__` devolve sempre a mesma instância armazenada no atributo de classe: é o Singleton. Como `a` e `b` são o mesmo objeto, `a is b` é True.'
+- mat: ESP
+  tema: SOLID – Liskov e Inversão de Dependência
+  enunciado: |-
+    Analise as assertivas sobre os princípios SOLID:
+
+    I. Pelo princípio da Inversão de Dependência, módulos de alto nível não devem depender de módulos de baixo nível; ambos devem depender de abstrações.
+
+    II. Pelo princípio da Substituição de Liskov, objetos de uma subclasse devem poder substituir objetos da superclasse sem alterar o comportamento esperado do programa.
+
+    III. Pelo princípio da Segregação de Interfaces, é preferível uma única interface com muitos métodos a várias interfaces pequenas e específicas.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas I e II.
+    C: Apenas II e III.
+    D: I, II e III.
+  gab: B
+  com: 'I e II corretas. III é o contrário do ISP: clientes não devem ser forçados a depender de métodos que não usam; por isso, várias interfaces específicas são preferíveis a uma interface “gorda”.'
+- mat: ESP
+  tema: Django ORM
+  enunciado: |-
+    Considere os modelos Django:
+
+    ```python
+    class Curso(models.Model):
+        nome = models.CharField(max_length=100)
+
+    class Aluno(models.Model):
+        nome = models.CharField(max_length=100)
+        curso = models.ForeignKey(Curso, on_delete=models.CASCADE)
+    ```
+
+    Sobre esse código, assinale a alternativa correta.
+  alt:
+    A: Ao excluir um aluno, o curso ao qual ele está vinculado também é excluído.
+    B: '`Aluno.objects.filter(curso__nome="ADS")` gera uma consulta que filtra os alunos pelo nome do curso relacionado.'
+    C: '`Aluno.objects.get(nome="Ana")` retorna uma lista vazia quando não existe aluno com esse nome.'
+    D: Para cada aluno de um laço, acessar `aluno.curso.nome` nunca gera consultas adicionais, mesmo sem `select_related`.
+  gab: B
+  com: 'O duplo sublinhado (`curso__nome`) atravessa o relacionamento e gera um JOIN. `on_delete=CASCADE` faz o contrário de A: excluir o CURSO exclui os alunos dele. `get` levanta `Aluno.DoesNotExist` quando não encontra (C errada). Sem `select_related`, cada acesso a `aluno.curso` gera uma consulta — o problema N+1 (D errada).'
+- mat: ESP
+  tema: Pydantic
+  enunciado: |-
+    Considere o código com Pydantic v2:
+
+    ```python
+    from pydantic import BaseModel, Field, ValidationError
+
+    class Produto(BaseModel):
+        nome: str
+        preco: float = Field(gt=0)
+        estoque: int = 0
+
+    p = Produto(nome="Cabo", preco="19.90")
+    print(p.preco + 1, p.estoque)
+    try:
+        Produto(nome="X", preco=0)
+    except ValidationError:
+        print("erro")
+    ```
+
+    A saída é:
+  alt:
+    A: Ocorre ValidationError na primeira criação, pois o preço foi passado como texto.
+    B: 19.901 0 e depois erro
+    C: 20.9 None e depois erro
+    D: 20.9 0 e depois erro
+  gab: D
+  com: No modo padrão (lax), o Pydantic converte a string ‘19.90’ para float 19.9; 19.9 + 1 = 20.9 (aproximadamente, como float). `estoque` assume o padrão 0. Na segunda criação, `preco=0` viola a restrição `gt=0` (maior que zero) e levanta `ValidationError`.
+- mat: ESP
+  tema: HTTP – códigos de status
+  enunciado: |-
+    Relacione a situação (Coluna 1) ao código de status HTTP mais adequado (Coluna 2).
+
+    Coluna 1: 1. O usuário enviou um token válido, mas não tem perfil de administrador para excluir o recurso. 2. O recurso foi excluído com sucesso e não há conteúdo a retornar. 3. A requisição não trouxe credenciais de autenticação. 4. O cliente excedeu o limite de requisições permitido.
+
+    Coluna 2:
+
+    ( ) 204
+
+    ( ) 401
+
+    ( ) 403
+
+    ( ) 429
+
+    A ordem correta, de cima para baixo, é:
+  alt:
+    A: 2 – 1 – 3 – 4
+    B: 2 – 3 – 1 – 4
+    C: 4 – 3 – 1 – 2
+    D: 2 – 3 – 4 – 1
+  gab: B
+  com: 204 No Content (2); 401 Unauthorized = não autenticado (3); 403 Forbidden = autenticado, mas sem permissão (1); 429 Too Many Requests = limite de taxa (4).
+- mat: ESP
+  tema: Front-end – CSS e AJAX
+  enunciado: |-
+    Considere o HTML `<p id="aviso" class="alerta">Prazo</p>` e as regras CSS abaixo, declaradas nesta ordem:
+
+    ```css
+    p { color: black; }
+    #aviso { color: blue; }
+    .alerta { color: red; }
+    p.alerta { color: green; }
+    ```
+
+    A cor final do texto é:
+  alt:
+    A: azul, pois o seletor de id tem especificidade maior que os de classe e de elemento.
+    B: verde, pois é a última regra que se aplica ao elemento.
+    C: vermelho, pois classes sempre prevalecem sobre ids.
+    D: preto, pois o seletor de elemento é o mais específico.
+  gab: A
+  com: 'Especificidade: id (0,1,0,0) > classe + elemento (0,0,1,1) > classe (0,0,1,0) > elemento (0,0,0,1). A ordem só desempata regras com a mesma especificidade. Sem `!important` ou estilo inline, o `#aviso` vence. Cascata e especificidade caíram no IF Sertão-PE 2025.'
+- mat: ESP
+  tema: SQL – subconsulta e agregação
+  enunciado: 'Considere a tabela `servidor(id, nome, campus, salario)`. A consulta que retorna o nome dos servidores cujo salário é maior que a média salarial de **todos** os servidores é:'
+  alt:
+    A: '`SELECT nome FROM servidor WHERE salario > AVG(salario);`'
+    B: '`SELECT nome FROM servidor GROUP BY nome HAVING salario > AVG(salario);`'
+    C: '`SELECT nome FROM servidor WHERE AVG(salario) < salario GROUP BY campus;`'
+    D: '`SELECT nome FROM servidor WHERE salario > (SELECT AVG(salario) FROM servidor);`'
+  gab: D
+  com: Funções de agregação não podem ser usadas diretamente no WHERE (A e C), pois o WHERE é avaliado antes do agrupamento. A subconsulta calcula a média geral uma vez e a compara com o salário de cada linha. Em B, a média seria por grupo (por nome), o que não atende ao enunciado.
+- mat: ESP
+  tema: Modelagem ER
+  enunciado: 'Em um sistema acadêmico, um aluno pode se matricular em várias disciplinas, e cada disciplina pode ter vários alunos matriculados. Para cada matrícula, registra-se a nota final. No modelo relacional, esse relacionamento deve ser implementado por meio de:'
+  alt:
+    A: uma chave estrangeira de disciplina na tabela aluno.
+    B: uma chave estrangeira de aluno na tabela disciplina.
+    C: um atributo multivalorado “disciplinas” na tabela aluno.
+    D: uma tabela associativa (matrícula), com chaves estrangeiras para aluno e disciplina e o atributo nota.
+  gab: D
+  com: Relacionamento N:M gera uma tabela associativa, cuja chave costuma ser composta pelas duas chaves estrangeiras; atributos do relacionamento (como a nota) ficam nela. Atributo multivalorado viola a 1FN.
+- mat: ESP
+  tema: Testes – pytest fixtures e parametrize
+  enunciado: |-
+    Considere o arquivo de testes:
+
+    ```python
+    import pytest
+
+    @pytest.fixture
+    def carrinho():
+        return []
+
+    def test_add(carrinho):
+        carrinho.append(1)
+        assert len(carrinho) == 1
+
+    def test_vazio(carrinho):
+        assert carrinho == []
+
+    @pytest.mark.parametrize("a, b, s", [(1, 2, 3), (2, 2, 4), (0, 0, 1)])
+    def test_soma(a, b, s):
+        assert a + b == s
+    ```
+
+    Ao executar `pytest`, o resultado é:
+  alt:
+    A: 3 testes aprovados e 1 reprovado.
+    B: 2 testes aprovados e 1 reprovado, pois a fixture é compartilhada entre os testes.
+    C: 4 testes aprovados e 1 reprovado.
+    D: 5 testes aprovados.
+  gab: C
+  com: 'A fixture tem escopo padrão `function`: cada teste recebe uma lista nova, então `test_vazio` passa. O `parametrize` gera 3 casos de `test_soma`; o caso (0, 0, 1) falha. Total: 5 testes, 4 aprovados e 1 reprovado.'
+- mat: ESP
+  tema: UML – diagramas
+  enunciado: Assinale a alternativa que contém apenas diagramas comportamentais da UML 2.
+  alt:
+    A: Classes, objetos e componentes.
+    B: Casos de uso, atividades, máquina de estados e sequência.
+    C: Implantação, pacotes e estrutura composta.
+    D: Classes, sequência e implantação.
+  gab: B
+  com: 'Comportamentais: casos de uso, atividades, máquina de estados e os de interação (sequência, comunicação, visão geral de interação e tempo). Estruturais: classes, objetos, componentes, implantação, pacotes, estrutura composta e perfil.'
+- mat: ESP
+  tema: Git – branches
+  enunciado: 'Um desenvolvedor precisa criar a branch `feature/login`, mudar para ela e, após os commits, publicá-la no repositório remoto `origin`, configurando o rastreamento. A sequência adequada é:'
+  alt:
+    A: '`git switch -c feature/login` e, depois dos commits, `git push -u origin feature/login`'
+    B: '`git branch feature/login` e `git merge origin`'
+    C: '`git checkout feature/login` e `git pull origin main`'
+    D: '`git init feature/login` e `git push --all`'
+  gab: A
+  com: '`git switch -c` (ou `git checkout -b`) cria e muda para a nova branch. `git push -u origin feature/login` envia e configura o upstream. Criar e trocar de branch e enviar ao remoto caiu no IFC 2026 (Fundatec).'
+- mat: ESP
+  tema: Criptografia
+  enunciado: 'Ana quer enviar a Bruno um documento de forma que somente Bruno consiga lê-lo e que Bruno tenha certeza de que foi Ana quem o enviou. Usando criptografia assimétrica, Ana deve:'
+  alt:
+    A: cifrar o documento com a sua própria chave pública e assiná-lo com a chave privada de Bruno.
+    B: cifrar o documento com a chave pública de Bruno e assiná-lo com a sua própria chave privada.
+    C: cifrar o documento com a chave privada de Bruno e assiná-lo com a sua chave pública.
+    D: cifrar e assinar o documento com uma única chave simétrica divulgada publicamente.
+  gab: B
+  com: 'Sigilo: cifra-se com a chave PÚBLICA do destinatário (só a privada dele decifra). Autenticidade e não repúdio: assina-se com a chave PRIVADA do remetente (qualquer um verifica com a pública dele). Ninguém tem acesso à chave privada de outra pessoa.'
+- mat: ESP
+  tema: Segurança web – XSS e CSRF
+  enunciado: |-
+    Analise as assertivas:
+
+    I. O XSS armazenado ocorre quando um script malicioso enviado por um usuário é gravado pela aplicação e depois exibido a outros usuários sem o devido tratamento.
+
+    II. O token anti-CSRF e o atributo SameSite em cookies são medidas de proteção contra Cross-Site Request Forgery.
+
+    III. O uso de HTTPS, por si só, impede ataques de XSS e de injeção de SQL.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas III.
+    C: Apenas I e II.
+    D: I, II e III.
+  gab: C
+  com: 'I e II corretas. III errada: o HTTPS protege os dados em trânsito (confidencialidade e integridade), mas não trata a entrada da aplicação; XSS e SQL injection exigem escapar a saída, validar a entrada e usar consultas parametrizadas.'
+- mat: ESP
+  tema: Shell Script e cron
+  enunciado: |-
+    Considere o script `limpa.sh`, executado com `./limpa.sh /var/log/app 7`:
+
+    ```bash
+    #!/bin/bash
+    DIR=$1
+    DIAS=$2
+    find "$DIR" -name "*.log" -mtime +"$DIAS" -delete
+    echo "Parâmetros: $# - Status: $?"
+    ```
+
+    E a entrada de crontab `30 3 * * 0 /opt/limpa.sh /var/log/app 7`. Assinale a alternativa correta.
+  alt:
+    A: 'O script imprime `Parâmetros: 2 - Status: 0` se o `find` terminar com sucesso, e o cron o executa aos domingos, às 3h30.'
+    B: '`$#` exibe o nome do script, e o cron executa o script todos os dias, às 30 minutos de cada hora.'
+    C: '`$?` exibe o PID do processo, e o cron executa o script no dia 30 de março.'
+    D: O script remove os arquivos com mais de 7 horas, e o cron executa o script às 0h30 do dia 3.
+  gab: A
+  com: '`$#` = quantidade de argumentos (2); `$?` = código de saída do último comando (0 = sucesso). `-mtime +7` = modificados há mais de 7 dias. Campos do cron: minuto (30), hora (3), dia do mês (*), mês (*), dia da semana (0 = domingo).'
+- mat: ESP
+  tema: Nginx e Gunicorn
+  enunciado: Sobre a implantação de uma aplicação Django em produção com Gunicorn e Nginx, assinale a alternativa INCORRETA.
+  alt:
+    A: O Gunicorn é um servidor de aplicação WSGI que executa o código Python com vários processos (workers).
+    B: O Nginx pode servir diretamente os arquivos estáticos coletados pelo `collectstatic`, aliviando o servidor de aplicação.
+    C: O Nginx pode encaminhar as requisições dinâmicas ao Gunicorn por meio da diretiva `proxy_pass`.
+    D: Em produção, recomenda-se manter `DEBUG = True` para facilitar o diagnóstico de erros pelos usuários.
+  gab: D
+  com: 'Em produção, `DEBUG` deve ser False: com True, o Django exibe páginas de erro detalhadas (com trechos de código e configurações), o que é falha de configuração de segurança (OWASP A02:2025). Também é preciso configurar `ALLOWED_HOSTS`.'
+- mat: ESP
+  tema: Monitoramento e observabilidade
+  enunciado: 'Os três pilares da observabilidade de sistemas distribuídos são:'
+  alt:
+    A: logs, métricas e traces (rastreamento distribuído).
+    B: backup, replicação e particionamento.
+    C: autenticação, autorização e auditoria.
+    D: build, testes e deploy.
+  gab: A
+  com: Logs (eventos), métricas (séries numéricas no tempo, como as coletadas pelo Prometheus e visualizadas no Grafana) e traces (caminho de uma requisição entre serviços, como no OpenTelemetry e no Jaeger).

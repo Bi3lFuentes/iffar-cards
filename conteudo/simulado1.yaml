@@ -1,0 +1,770 @@
+titulo: Simulado 1
+texto_titulo: O código e a escola
+texto: |-
+  Há pouco mais de uma década, falar em programação na escola pública soava como luxo. Hoje, o tema aparece em documentos oficiais, em feiras de ciências e, sobretudo, nas conversas dos próprios estudantes, que já não se contentam em apenas consumir aplicativos: querem entender como eles funcionam. Essa mudança, embora animadora, exige cautela, pois o entusiasmo com a tecnologia costuma vir acompanhado de promessas que a realidade nem sempre cumpre.
+
+  O primeiro equívoco é supor que basta instalar computadores para que a aprendizagem aconteça. Laboratórios bem equipados, quando não há professores preparados nem tempo no currículo para explorá-los, transformam-se em salas trancadas, que só se abrem em dia de visita. A tecnologia, nesse caso, funciona mais como vitrine do que como ferramenta.
+
+  O segundo equívoco é tratar a programação como um fim em si mesma. Ensinar a escrever código sem discutir para que e para quem ele serve forma técnicos competentes, mas não necessariamente cidadãos críticos. Um algoritmo que decide quem recebe um benefício social, por exemplo, carrega escolhas humanas, e essas escolhas precisam ser compreendidas por quem o constrói e por quem é afetado por ele.
+
+  Nos institutos federais, onde a formação técnica convive com a formação geral, essa tensão é particularmente visível. O estudante que aprende a desenvolver um sistema também estuda história, sociologia e língua portuguesa, e é justamente esse encontro que permite perguntar não só "como fazer", mas também "por que fazer". Trata-se de uma concepção de educação que vê o trabalho como princípio educativo, e não apenas como destino.
+
+  Nada disso significa desprezar a técnica. Ao contrário: dominar uma linguagem de programação, saber testar o próprio código e trabalhar em equipe são habilidades que abrem portas reais. O ponto é que a técnica, sozinha, envelhece rápido. As ferramentas de hoje serão substituídas amanhã; a capacidade de aprender, de questionar e de colaborar, não.
+
+  Talvez a melhor imagem para essa educação seja a de um bom programa: ele resolve o problema proposto, mas é escrito de modo que outras pessoas possam lê-lo, corrigi-lo e melhorá-lo. Uma escola que forma assim não entrega apenas profissionais ao mercado; devolve à sociedade pessoas capazes de reescrever, quando for preciso, as regras do próprio jogo.
+questoes:
+- mat: POR
+  tema: Interpretação
+  enunciado: |-
+    Considere as seguintes afirmações sobre o texto:
+
+    I. O autor considera que o interesse dos estudantes por programação é positivo, mas alerta para expectativas exageradas.
+
+    II. Para o autor, laboratórios de informática são inúteis nas escolas públicas.
+
+    III. O texto defende que a formação técnica deve estar articulada à reflexão sobre os usos sociais da tecnologia.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas II.
+    C: Apenas I e III.
+    D: I, II e III.
+  gab: C
+  com: 'I está correta: a mudança é “animadora”, mas “exige cautela” diante de promessas não cumpridas. II está incorreta: o autor critica laboratórios sem professores preparados e sem tempo no currículo, não os laboratórios em si — é uma generalização que o texto não faz. III está correta: é a tese do 3º e do 4º parágrafos.'
+- mat: POR
+  tema: Conectivos
+  enunciado: 'No trecho “Essa mudança, **embora** animadora, exige cautela, **pois** o entusiasmo com a tecnologia costuma vir acompanhado de promessas”, os conectivos destacados estabelecem, respectivamente, relações de:'
+  alt:
+    A: concessão e explicação.
+    B: adversidade e conclusão.
+    C: condição e causa.
+    D: concessão e conclusão.
+  gab: A
+  com: “Embora” é conjunção concessiva (admite um fato que não impede o principal). “Pois” anteposto ao verbo, introduzindo justificativa do que foi dito, é explicativo/causal. “Pois” só é conclusivo quando vem posposto ao verbo, entre vírgulas.
+- mat: POR
+  tema: Crase
+  enunciado: Assinale a alternativa em que o acento indicativo de crase está empregado corretamente.
+  alt:
+    A: O laboratório só fica aberto à partir das 14h.
+    B: Os estudantes começaram à programar no primeiro ano.
+    C: A escola dedicou o prêmio àquela professora de sociologia.
+    D: O sistema foi apresentado à pessoas da comunidade.
+  gab: C
+  com: 'C: “dedicar algo a alguém” + “aquela” = àquela. A: não há crase antes de verbo (“a partir”). B: não há crase antes de verbo (“a programar”). D: “a” singular antes de palavra no plural indica apenas preposição (“a pessoas”); com artigo seria “às pessoas”.'
+- mat: POR
+  tema: Pronome relativo e regência
+  enunciado: |-
+    Considere as frases abaixo, que reescrevem ideias do texto:
+
+    I. Os laboratórios \_\_ os estudantes tanto aspiram ficam trancados.
+
+    II. A concepção de educação \_\_ o texto se refere vê o trabalho como princípio educativo.
+
+    III. São habilidades \_\_ dependem portas reais no mercado de trabalho.
+
+    Assinale a alternativa que preenche, correta e respectivamente, as lacunas.
+  alt:
+    A: que – que – de que
+    B: a que – a que – de que
+    C: a que – de que – que
+    D: de que – a que – a que
+  gab: B
+  com: 'Aspirar (desejar) rege a preposição “a”: “aspiram a os laboratórios” → “a que”. Referir-se rege “a”: “a que se refere”. Depender rege “de”: “de que dependem”. A preposição exigida pelo verbo vem antes do pronome relativo.'
+- mat: POR
+  tema: Concordância verbal
+  enunciado: Assinale a alternativa que está de acordo com a norma-padrão quanto à concordância verbal.
+  alt:
+    A: Haviam muitos estudantes interessados em programação.
+    B: Fazem dez anos que o tema chegou às escolas.
+    C: Devem haver professores preparados para usar os laboratórios.
+    D: Existem escolhas humanas por trás de cada algoritmo.
+  gab: D
+  com: '“Existir” é pessoal e concorda com o sujeito “escolhas”. “Haver” no sentido de existir e “fazer” indicando tempo são impessoais (ficam no singular): “Havia muitos estudantes”, “Faz dez anos”. O verbo impessoal passa a impessoalidade ao auxiliar: “Deve haver professores”.'
+- mat: POR
+  tema: Pontuação e oração adjetiva
+  enunciado: 'No trecho “transformam-se em salas trancadas, **que só se abrem em dia de visita**”, a retirada da vírgula antes de “que”:'
+  alt:
+    A: manteria o sentido original, pois a vírgula é facultativa antes de pronome relativo.
+    B: tornaria a oração adjetiva restritiva, alterando o sentido do trecho.
+    C: provocaria erro de concordância entre “salas” e “abrem”.
+    D: transformaria a oração em subordinada substantiva objetiva direta.
+  gab: B
+  com: Com vírgula, a oração adjetiva é explicativa (todas as salas trancadas só se abrem em dia de visita). Sem vírgula, seria restritiva (apenas certas salas trancadas, as que só se abrem em dia de visita). A pontuação muda o sentido; não altera a concordância nem a classificação como adjetiva.
+- mat: POR
+  tema: Classe gramatical / função do "que"
+  enunciado: |-
+    Analise o vocábulo “que” nos trechos abaixo:
+
+    I. “supor **que** basta instalar computadores”
+
+    II. “salas trancadas, **que** só se abrem em dia de visita”
+
+    III. “promessas **que** a realidade nem sempre cumpre”
+
+    Assinale a alternativa que classifica corretamente cada ocorrência.
+  alt:
+    A: I – conjunção integrante; II – pronome relativo; III – pronome relativo.
+    B: I – pronome relativo; II – conjunção integrante; III – conjunção integrante.
+    C: I – conjunção integrante; II – conjunção explicativa; III – partícula expletiva.
+    D: I – conjunção causal; II – pronome relativo; III – conjunção integrante.
+  gab: A
+  com: 'I introduz oração substantiva objetiva direta de “supor” (conjunção integrante; pode ser substituída por “isso”: supor isso). II retoma “salas” (= as quais só se abrem): pronome relativo. III retoma “promessas” (= as quais a realidade nem sempre cumpre): pronome relativo, com função de objeto direto de “cumpre”.'
+- mat: POR
+  tema: Reescrita e sentido
+  enunciado: 'Assinale a alternativa que reescreve o trecho “**Ao contrário**: dominar uma linguagem de programação […] são habilidades que abrem portas reais” mantendo o sentido e a correção gramatical.'
+  alt:
+    A: 'Pelo contrário: dominar uma linguagem de programação […] são habilidades que abrem portas reais.'
+    B: 'Portanto: dominar uma linguagem de programação […] são habilidades que abrem portas reais.'
+    C: Contudo, dominar uma linguagem de programação […] é uma habilidade que fecham portas reais.
+    D: Ainda que dominar uma linguagem de programação […] sejam habilidades que abrem portas reais.
+  gab: A
+  com: '“Pelo contrário” equivale a “ao contrário” (introduz ideia que se opõe à anterior: “nada disso significa desprezar a técnica”). “Portanto” é conclusivo; “contudo” é adversativo e a alternativa C ainda tem erro de concordância (“habilidade que fecham”) e muda o sentido; D transforma a frase em oração concessiva sem oração principal.'
+- mat: POR
+  tema: Ortografia e acentuação
+  enunciado: Considerando o Acordo Ortográfico vigente, assinale a alternativa em que todas as palavras estão grafadas corretamente.
+  alt:
+    A: ideia – heroico – voo – infraestrutura
+    B: idéia – heróico – vôo – infra-estrutura
+    C: ideia – heróico – voo – infra-estrutura
+    D: idéia – heroico – vôo – infraestrutura
+  gab: A
+  com: O Acordo eliminou o acento dos ditongos abertos “ei” e “oi” nas paroxítonas (ideia, heroico), o acento de “oo” (voo) e o hífen quando o prefixo termina em vogal e a palavra seguinte começa com vogal diferente (infraestrutura).
+- mat: POR
+  tema: Figura de linguagem
+  enunciado: 'No último parágrafo, ao comparar a educação a “um bom programa”, que pode ser lido, corrigido e melhorado por outras pessoas, o autor emprega predominantemente:'
+  alt:
+    A: hipérbole.
+    B: pleonasmo.
+    C: eufemismo.
+    D: metáfora (analogia).
+  gab: D
+  com: 'O autor aproxima dois domínios (educação e programa de computador) por semelhança, construindo uma imagem: é metáfora/analogia. Não há exagero (hipérbole), suavização (eufemismo) nem redundância (pleonasmo).'
+- mat: LEG
+  tema: CF – Fundamentos e objetivos
+  enunciado: 'De acordo com a Constituição Federal, constitui **fundamento** da República Federativa do Brasil:'
+  alt:
+    A: erradicar a pobreza e a marginalização.
+    B: garantir o desenvolvimento nacional.
+    C: a prevalência dos direitos humanos.
+    D: o pluralismo político.
+  gab: D
+  com: 'Art. 1º: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político. A e B são objetivos fundamentais (art. 3º, sempre com verbos). C é princípio das relações internacionais (art. 4º).'
+- mat: LEG
+  tema: CF – Art. 37
+  enunciado: |-
+    Sobre a Administração Pública, conforme o art. 37 da Constituição Federal, analise as assertivas:
+
+    I. O prazo de validade do concurso público será de até dois anos, prorrogável uma vez, por igual período.
+
+    II. As funções de confiança serão exercidas preferencialmente por servidores ocupantes de cargo efetivo.
+
+    III. É permitida a acumulação remunerada de um cargo de professor com outro técnico ou científico, havendo compatibilidade de horários.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas I e III.
+    C: Apenas II e III.
+    D: I, II e III.
+  gab: B
+  com: 'I: art. 37, III. II está errada: funções de confiança são exercidas **exclusivamente** por servidores de cargo efetivo (art. 37, V); cargos em comissão é que têm percentuais mínimos para servidores de carreira. III: art. 37, XVI, b. Atualização: desde a EC 138/2025, o professor pode acumular com outro cargo de **qualquer natureza**, havendo compatibilidade de horários; “técnico ou científico” é a redação anterior.'
+- mat: LEG
+  tema: CF – Educação
+  enunciado: |-
+    Conforme a Constituição Federal, a União aplicará anualmente, na manutenção e desenvolvimento do ensino, nunca menos de \_\_\_\_ da receita resultante de impostos, e os Estados, o Distrito Federal e os Municípios, no mínimo \_\_\_\_. As universidades obedecerão ao princípio da \_\_\_\_ entre ensino, pesquisa e extensão.
+
+    Assinale a alternativa que preenche, correta e respectivamente, as lacunas.
+  alt:
+    A: 18% – 25% – indissociabilidade
+    B: 25% – 18% – indissociabilidade
+    C: 18% – 25% – complementaridade
+    D: 20% – 25% – autonomia
+  gab: A
+  com: Art. 212 (União 18%; Estados, DF e Municípios 25%) e art. 207 (indissociabilidade entre ensino, pesquisa e extensão). Autonomia didático-científica, administrativa e de gestão financeira e patrimonial é outra garantia do art. 207.
+- mat: LEG
+  tema: Lei 8.112 – Posse e exercício
+  enunciado: De acordo com a Lei nº 8.112/1990, assinale a alternativa correta.
+  alt:
+    A: A posse ocorrerá no prazo de quinze dias contados da publicação do ato de provimento.
+    B: É de trinta dias o prazo para o servidor empossado em cargo público entrar em exercício, contados da data da posse.
+    C: Só haverá posse nos casos de provimento de cargo por nomeação.
+    D: A posse não poderá dar-se mediante procuração, por se tratar de ato personalíssimo.
+  gab: C
+  com: Art. 13, §4º. A posse ocorre em 30 dias da publicação do ato de provimento (art. 13, §1º) e pode ser feita por procuração específica (§3º). O exercício deve começar em 15 dias contados da posse (art. 15, §1º) — a banca costuma inverter esses dois prazos.
+- mat: LEG
+  tema: Lei 8.112 – Formas de provimento
+  enunciado: |-
+    Relacione a forma de provimento (Coluna 1) à sua definição (Coluna 2), conforme a Lei nº 8.112/1990.
+
+    Coluna 1: 1. Reversão · 2. Reintegração · 3. Recondução · 4. Readaptação
+
+    Coluna 2:
+
+    ( ) Retorno à atividade de servidor aposentado.
+
+    ( ) Retorno do servidor estável ao cargo anteriormente ocupado, por inabilitação em estágio probatório relativo a outro cargo.
+
+    ( ) Investidura do servidor em cargo de atribuições compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental.
+
+    ( ) Reinvestidura do servidor estável no cargo anteriormente ocupado, quando invalidada a sua demissão.
+
+    A ordem correta de preenchimento dos parênteses, de cima para baixo, é:
+  alt:
+    A: 1 – 3 – 4 – 2
+    B: 2 – 3 – 4 – 1
+    C: 1 – 4 – 3 – 2
+    D: 3 – 1 – 4 – 2
+  gab: A
+  com: Reversão (art. 25) = retorno do aposentado; recondução (art. 29) = volta do estável ao cargo anterior por inabilitação no estágio probatório de outro cargo ou reintegração do anterior ocupante; readaptação (art. 24) = cargo compatível com a limitação; reintegração (art. 28) = volta do estável quando invalidada a demissão.
+- mat: LEG
+  tema: Lei 8.112 – Licenças
+  enunciado: 'Conforme a Lei nº 8.112/1990, a licença por motivo de doença em pessoa da família, incluídas as prorrogações, poderá ser concedida a cada período de doze meses por até:'
+  alt:
+    A: 30 dias com remuneração e 60 dias sem remuneração.
+    B: 120 dias com remuneração, vedada a concessão sem remuneração.
+    C: 90 dias com remuneração e 90 dias sem remuneração.
+    D: 60 dias, consecutivos ou não, mantida a remuneração, e 90 dias, consecutivos ou não, sem remuneração.
+  gab: D
+  com: Art. 83, §2º. Esse dispositivo caiu na prova de Analista de TI do IF Sertão-PE 2025 (Fundatec).
+- mat: LEG
+  tema: Lei 8.112 – Penalidades e prescrição
+  enunciado: |-
+    Considerando o regime disciplinar da Lei nº 8.112/1990, analise as assertivas e assinale V (verdadeiro) ou F (falso).
+
+    ( ) Configura abandono de cargo a ausência intencional do servidor ao serviço por mais de trinta dias consecutivos.
+
+    ( ) A penalidade de suspensão não poderá exceder noventa dias.
+
+    ( ) A ação disciplinar prescreverá em cento e oitenta dias quanto à suspensão.
+
+    ( ) A responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria.
+
+    A ordem correta de preenchimento dos parênteses, de cima para baixo, é:
+  alt:
+    A: V – V – F – V
+    B: V – F – V – V
+    C: F – V – F – F
+    D: V – V – V – F
+  gab: A
+  com: 'Art. 138 (abandono: mais de 30 dias consecutivos) – V. Art. 130 (suspensão até 90 dias) – V. Art. 142: a prescrição é de 2 anos para suspensão; 180 dias é para advertência – F. Art. 126 – V.'
+- mat: LEG
+  tema: Lei 9.784 – Delegação
+  enunciado: 'Segundo a Lei nº 9.784/1999, NÃO podem ser objeto de delegação:'
+  alt:
+    A: a edição de atos normativos, a decisão de recursos administrativos e as matérias de competência exclusiva do órgão ou autoridade.
+    B: a instrução de processos, a emissão de pareceres e a intimação dos interessados.
+    C: os atos de mero expediente, a edição de atos normativos e a avocação.
+    D: a decisão de recursos administrativos, a convalidação de atos e a revogação de atos discricionários.
+  gab: A
+  com: 'Art. 13 (CE-NO-RA: competência exclusiva, atos normativos, recursos administrativos). Lembre ainda: a delegação pode ser feita a órgãos não hierarquicamente subordinados (art. 12) e é revogável a qualquer tempo (art. 14, §2º).'
+- mat: LEG
+  tema: Lei 9.784 – Recursos e prazos
+  enunciado: Sobre o recurso administrativo na Lei nº 9.784/1999, assinale a alternativa INCORRETA.
+  alt:
+    A: Salvo disposição legal específica, é de dez dias o prazo para interposição de recurso, contado a partir da ciência ou divulgação oficial da decisão.
+    B: O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar no prazo de cinco dias, o encaminhará à autoridade superior.
+    C: O recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa.
+    D: Salvo exigência legal, a interposição de recurso depende de caução, e o recurso tem, como regra, efeito suspensivo.
+  gab: D
+  com: A interposição de recurso **independe de caução**, salvo exigência legal (art. 56, §2º), e, salvo disposição em contrário, o recurso **não tem efeito suspensivo** (art. 61). A, B e C reproduzem os arts. 59, 56, §1º, e 57.
+- mat: LEG
+  tema: Decreto 1.171 – Código de Ética
+  enunciado: 'De acordo com o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), a pena aplicável ao servidor público pela Comissão de Ética é a de:'
+  alt:
+    A: advertência, registrada nos assentamentos funcionais.
+    B: suspensão de até trinta dias.
+    C: censura, fundamentada em parecer assinado por todos os seus integrantes, com ciência do faltoso.
+    D: multa, convertida da suspensão na razão de cinquenta por cento por dia.
+  gab: C
+  com: Inciso XXII do Anexo. Advertência, suspensão e multa (conversão da suspensão) são penalidades disciplinares da Lei 8.112, aplicadas em sindicância ou PAD, não pela Comissão de Ética.
+- mat: LEG
+  tema: Lei 8.429 – Improbidade
+  enunciado: Considerando a Lei nº 8.429/1992, com as alterações da Lei nº 14.230/2021, assinale a alternativa correta.
+  alt:
+    A: Constituem atos de improbidade administrativa as condutas dolosas ou culposas tipificadas na lei.
+    B: Para os atos que atentam contra os princípios da administração pública (art. 11), estão previstas, entre outras, a perda da função pública e a suspensão dos direitos políticos por até 14 anos.
+    C: Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado, não bastando a voluntariedade do agente.
+    D: A ação para a aplicação das sanções prescreve em 5 anos, contados da data em que o fato se tornou conhecido.
+  gab: C
+  com: Art. 1º, §2º. Após 2021 só há improbidade dolosa (A errada). Para o art. 11, as sanções são multa de até 24 vezes a remuneração e proibição de contratar por até 4 anos (B errada; até 14 anos é para o art. 9º). A prescrição é de 8 anos a partir da ocorrência do fato (art. 23) (D errada).
+- mat: LEG
+  tema: Lei 11.892 – Institutos Federais
+  enunciado: |-
+    De acordo com a Lei nº 11.892/2008, analise as assertivas:
+
+    I. Os Institutos Federais são instituições de educação superior, básica e profissional, pluricurriculares e multicampi.
+
+    II. Para efeitos da regulação, avaliação e supervisão das instituições e dos cursos de educação superior, os Institutos Federais são equiparados às universidades federais.
+
+    III. Os Institutos Federais devem garantir o mínimo de 50% de suas vagas para cursos de licenciatura e de formação pedagógica.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas I e II.
+    C: Apenas II e III.
+    D: I, II e III.
+  gab: B
+  com: 'I: art. 2º, caput. II: art. 2º, §1º. III está errada: 50% é o mínimo para educação profissional técnica de nível médio; para licenciaturas e formação de professores o mínimo é 20% (art. 8º).'
+- mat: LEG
+  tema: Lei 11.892 – Reitor
+  enunciado: |-
+    Conforme a Lei nº 11.892/2008, os Reitores dos Institutos Federais serão nomeados pelo \_\_\_\_\_\_\_\_, para mandato de \_\_\_\_ anos, permitida uma recondução, após processo de consulta à comunidade escolar, atribuindo-se o peso de \_\_\_\_\_\_ para a manifestação de cada um dos segmentos: corpo docente, servidores técnico-administrativos e corpo discente.
+
+    Assinale a alternativa que preenche, correta e respectivamente, as lacunas.
+  alt:
+    A: Ministro da Educação – 4 – 1/3
+    B: Presidente da República – 4 – 1/3
+    C: Presidente da República – 2 – 70% para docentes
+    D: Conselho Superior – 4 – 1/3
+  gab: B
+  com: Art. 12 da Lei 11.892/2008. Não confunda com o Diretor-Geral de campus, que é nomeado pelo Reitor (art. 13), também para 4 anos com uma recondução e consulta com peso de 1/3 por segmento. O peso de 70% para docentes é regra das universidades federais (Lei 9.192/1995), não dos IFs.
+- mat: LEG
+  tema: Regimento Geral do IFFar
+  enunciado: 'Segundo o Regimento Geral do Instituto Federal Farroupilha, é correto afirmar:'
+  alt:
+    A: O Colégio de Dirigentes é o órgão máximo do Instituto, de caráter deliberativo, e aprova o Plano de Desenvolvimento Institucional.
+    B: O Conselho Superior é presidido por um representante eleito entre os docentes.
+    C: A Auditoria Interna é subordinada ao Colégio de Dirigentes e vinculada administrativamente à Pró-Reitoria de Administração.
+    D: O Conselho Superior é órgão de caráter consultivo e deliberativo, e compete a ele aprovar o PDI e autorizar a criação, as alterações curriculares e a extinção de cursos.
+  gab: D
+  com: Arts. 9º e 11 do Regimento. O CONSUP é o órgão máximo (consultivo e deliberativo); o CODIR é consultivo (art. 12). A Auditoria Interna é vinculada administrativamente ao dirigente máximo e subordinada ao CONSUP (art. 67). CONSUP e CODIR são presididos pelo(a) Reitor(a) (art. 8º, parágrafo único).
+- mat: LEG
+  tema: Lei 14.540/2023
+  enunciado: Sobre o Programa de Prevenção e Enfrentamento ao Assédio Sexual e demais Crimes contra a Dignidade Sexual e à Violência Sexual, instituído pela Lei nº 14.540/2023, assinale a alternativa correta.
+  alt:
+    A: Aplica-se somente à administração pública federal direta.
+    B: Prevê que os registros de frequência dos cursos de capacitação sejam mantidos pelo prazo de um ano.
+    C: Estabelece que quem tiver conhecimento da prática de assédio sexual tem o dever legal de denunciá-la e de colaborar com os procedimentos de apuração.
+    D: Proíbe a capacitação na modalidade a distância, exigindo cursos exclusivamente presenciais.
+  gab: C
+  com: Art. 5º, §1º. O programa abrange a administração direta e indireta de todas as esferas (art. 1º) — A errada; os registros são mantidos por 5 anos (art. 7º) — B errada; a capacitação pode ser presencial ou a distância (art. 5º, VII) — D errada.
+- mat: ESP
+  tema: Python – fatiamento
+  enunciado: |-
+    Considere o código Python a seguir:
+
+    ```python
+    s = "IFFarroupilha"
+    print(s[2:7], s[::-3], s[-4:])
+    ```
+
+    A saída produzida é:
+  alt:
+    A: Farro aioaI ilha
+    B: Farr aioaI ilha
+    C: Farro ahuaF ilha
+    D: Farro aioaI pilha
+  gab: A
+  com: 'Índices: I(0) F(1) F(2) a(3) r(4) r(5) o(6) u(7) p(8) i(9) l(10) h(11) a(12). s[2:7] vai do índice 2 ao 6 (o fim é exclusivo): ‘Farro’. s[::-3] começa no último índice (12) e anda de 3 em 3 para trás: 12, 9, 6, 3, 0 → ‘a’, ‘i’, ‘o’, ‘a’, ‘I’ = ‘aioaI’. s[-4:] pega os quatro últimos caracteres: ‘ilha’.'
+- mat: ESP
+  tema: Python – argumento padrão mutável
+  enunciado: |-
+    Qual é a saída do código abaixo?
+
+    ```python
+    def registra(evento, log=[]):
+        log.append(evento)
+        return len(log)
+
+    registra("login")
+    registra("upload")
+    print(registra("logout", []), registra("erro"))
+    ```
+  alt:
+    A: 1 1
+    B: 1 3
+    C: 3 3
+    D: 3 4
+  gab: B
+  com: O valor padrão `log=[]` é avaliado uma única vez, na definição da função, e é compartilhado entre as chamadas que não passam `log`. Depois de ‘login’ e ‘upload’, a lista padrão tem 2 itens. A chamada com `[]` usa uma lista nova → 1. A chamada ‘erro’ volta a usar a lista padrão → 3.
+- mat: ESP
+  tema: Python – comprehensions e geradores
+  enunciado: |-
+    Considere o código:
+
+    ```python
+    g = (x * 2 for x in range(5) if x % 2)
+    print(sum(g), list(g))
+    ```
+
+    Qual é a saída?
+  alt:
+    A: 8 []
+    B: 8 [2, 6]
+    C: 20 []
+    D: 4 [2, 6]
+  gab: A
+  com: 'O gerador produz x*2 para x ímpar em 0..4: x=1 → 2 e x=3 → 6; soma 8. Um gerador só pode ser percorrido uma vez: depois de consumido por `sum`, `list(g)` retorna lista vazia.'
+- mat: ESP
+  tema: Python – match/case
+  enunciado: |-
+    Considere o código, executado em Python 3.10 ou superior:
+
+    ```python
+    def classifica(cmd):
+        match cmd:
+            case {"tipo": "erro", "codigo": c} if c >= 500:
+                return "servidor"
+            case {"tipo": "erro"}:
+                return "cliente"
+            case [x, *resto]:
+                return f"lista:{len(resto)}"
+            case _:
+                return "outro"
+
+    print(classifica({"tipo": "erro", "codigo": 404, "msg": "x"}),
+          classifica(["a", "b", "c"]),
+          classifica("abc"))
+    ```
+
+    A saída é:
+  alt:
+    A: servidor lista:2 lista:2
+    B: outro lista:2 outro
+    C: cliente lista:3 outro
+    D: cliente lista:2 outro
+  gab: D
+  com: O dicionário casa o 1º padrão de mapeamento (chaves extras são permitidas), mas a guarda `c >= 500` falha (404); casa então o 2º → ‘cliente’. A lista casa `[x, *resto]` com resto = [‘b’,‘c’] → ‘lista:2’. Strings NÃO casam com padrões de sequência no match (str, bytes e bytearray são excluídos), por isso ‘abc’ vai para `_` → ‘outro’.
+- mat: ESP
+  tema: Python – decorators
+  enunciado: |-
+    Analise o código:
+
+    ```python
+    def dobra(f):
+        def w(*a):
+            return f(*a) * 2
+        return w
+
+    def soma1(f):
+        def w(*a):
+            return f(*a) + 1
+        return w
+
+    @dobra
+    @soma1
+    def valor(x):
+        return x
+
+    print(valor(5))
+    ```
+
+    O valor impresso é:
+  alt:
+    A: '11'
+    B: '12'
+    C: '10'
+    D: '6'
+  gab: B
+  com: 'Decorators são aplicados de baixo para cima: valor = dobra(soma1(valor)). Na chamada, soma1 calcula 5 + 1 = 6 e dobra devolve 6 * 2 = 12.'
+- mat: ESP
+  tema: Python – exceções
+  enunciado: |-
+    Qual é a saída do código abaixo?
+
+    ```python
+    def f(v):
+        try:
+            r = 10 // v
+        except ZeroDivisionError:
+            return "Z"
+        else:
+            return f"R{r}"
+        finally:
+            print("F", end=" ")
+
+    print(f(0), f(3))
+    ```
+  alt:
+    A: Z R3 F F
+    B: F F Z R3
+    C: F Z F R3
+    D: Z F R3 F
+  gab: B
+  com: 'O bloco `finally` sempre executa antes de a função efetivamente retornar. As duas chamadas f(0) e f(3) são avaliadas antes de o `print` externo escrever qualquer coisa; cada uma imprime ‘F’ no seu finally. Depois o print externo escreve ‘Z R3’. Resultado: ‘F F Z R3’.'
+- mat: ESP
+  tema: Python – ambiente e empacotamento
+  enunciado: |-
+    Considere as afirmações sobre gerenciamento de ambiente e pacotes em Python:
+
+    I. O comando `python -m venv .venv` cria um ambiente virtual isolado no diretório `.venv`.
+
+    II. O arquivo `pyproject.toml` pode declarar, na tabela `[project]`, o nome, a versão e as dependências do projeto, e, na tabela `[build-system]`, o backend de construção.
+
+    III. O comando `pip freeze` instala as versões exatas listadas no arquivo `requirements.txt`.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas I e II.
+    C: Apenas II e III.
+    D: I, II e III.
+  gab: B
+  com: 'I e II corretas (PEP 405 e PEPs 517/518/621). III errada: `pip freeze` LISTA os pacotes instalados com suas versões (geralmente redirecionado para gerar o requirements.txt); quem instala a partir do arquivo é `pip install -r requirements.txt`.'
+- mat: ESP
+  tema: Estruturas de dados – árvore
+  enunciado: 'Os valores 50, 30, 70, 20, 40, 60 e 80 são inseridos, nessa ordem, em uma árvore binária de busca inicialmente vazia. O percurso em **pós-ordem** dessa árvore é:'
+  alt:
+    A: 20, 30, 40, 50, 60, 70, 80
+    B: 50, 30, 20, 40, 70, 60, 80
+    C: 20, 40, 30, 60, 80, 70, 50
+    D: 80, 70, 60, 50, 40, 30, 20
+  gab: C
+  com: 'A árvore tem raiz 50; à esquerda 30 (filhos 20 e 40); à direita 70 (filhos 60 e 80). Pós-ordem = esquerda, direita, raiz: 20, 40, 30, 60, 80, 70, 50. A alternativa A é o percurso em ordem (que, na BST, sai ordenado) e B é a pré-ordem.'
+- mat: ESP
+  tema: Algoritmos – complexidade
+  enunciado: Sobre algoritmos de ordenação e busca, assinale a alternativa correta.
+  alt:
+    A: O Quick Sort tem complexidade O(n log n) em todos os casos, inclusive no pior caso.
+    B: A busca binária pode ser aplicada a qualquer lista, ordenada ou não, com complexidade O(log n).
+    C: O Merge Sort é estável e tem complexidade O(n log n) no melhor, no médio e no pior caso.
+    D: O Insertion Sort tem complexidade O(n²) mesmo quando a entrada já está ordenada.
+  gab: C
+  com: 'Merge Sort: O(n log n) em todos os casos e estável (usa memória auxiliar O(n)). Quick Sort tem pior caso O(n²) (A errada). Busca binária exige lista ordenada (B errada). Insertion Sort é O(n) no melhor caso, com entrada ordenada (D errada).'
+- mat: ESP
+  tema: POO – Python
+  enunciado: |-
+    Considere o código:
+
+    ```python
+    class Conta:
+        taxa = 0.01
+        def __init__(self, saldo):
+            self.__saldo = saldo
+        @property
+        def saldo(self):
+            return self.__saldo
+
+    c = Conta(100)
+    c.taxa = 0.02
+    print(Conta.taxa, c.saldo, hasattr(c, "_Conta__saldo"))
+    ```
+
+    A saída é:
+  alt:
+    A: 0.02 100 False
+    B: Ocorre AttributeError, pois \_\_saldo é privado.
+    C: 0.01 100 False
+    D: 0.01 100 True
+  gab: D
+  com: '`c.taxa = 0.02` cria um atributo de instância que esconde o de classe; `Conta.taxa` continua 0.01. A property `saldo` acessa o atributo internamente. Atributos com dois sublinhados sofrem name mangling e ficam como `_Conta__saldo` — existem e são acessíveis por esse nome, por isso `hasattr` retorna True.'
+- mat: ESP
+  tema: SOLID
+  enunciado: 'Uma classe `RelatorioService` possui um método que, a cada novo formato de exportação (PDF, CSV, XLSX), recebe um novo bloco `if/elif` testando o tipo de formato. A equipe decide criar uma interface `Exportador` com uma implementação por formato, de modo que novos formatos possam ser adicionados sem alterar `RelatorioService`. Essa refatoração atende diretamente ao princípio:'
+  alt:
+    A: da Responsabilidade Única (SRP).
+    B: da Segregação de Interfaces (ISP).
+    C: Aberto/Fechado (OCP).
+    D: da Substituição de Liskov (LSP).
+  gab: C
+  com: 'OCP: entidades abertas para extensão (novos exportadores) e fechadas para modificação (RelatorioService não muda). A solução também lembra o padrão Strategy. Se a classe dependesse da abstração injetada, também atenderia à Inversão de Dependência, mas a motivação descrita é o OCP.'
+- mat: ESP
+  tema: Padrões de projeto
+  enunciado: |-
+    Relacione o padrão de projeto (Coluna 1) ao seu propósito (Coluna 2).
+
+    Coluna 1: 1. Observer · 2. Adapter · 3. Singleton · 4. Strategy
+
+    Coluna 2:
+
+    ( ) Garantir que uma classe tenha uma única instância e fornecer um ponto global de acesso a ela.
+
+    ( ) Definir uma família de algoritmos, encapsular cada um e torná-los intercambiáveis.
+
+    ( ) Converter a interface de uma classe em outra interface esperada pelos clientes.
+
+    ( ) Definir uma dependência um-para-muitos, de modo que, quando um objeto muda de estado, seus dependentes são notificados.
+
+    A ordem correta, de cima para baixo, é:
+  alt:
+    A: 3 – 4 – 2 – 1
+    B: 3 – 2 – 4 – 1
+    C: 1 – 4 – 2 – 3
+    D: 4 – 3 – 1 – 2
+  gab: A
+  com: 'Definições do GoF: Singleton (criacional), Strategy (comportamental), Adapter (estrutural) e Observer (comportamental). Relacionar colunas de padrões caiu no IFC 2026 (Fundatec).'
+- mat: ESP
+  tema: Web – HTTP/REST
+  enunciado: Em uma API RESTful, assinale a alternativa correta sobre métodos HTTP e códigos de status.
+  alt:
+    A: O método POST é idempotente, por isso repetir a mesma requisição não cria novos recursos.
+    B: O código 401 indica que o cliente está autenticado, mas não tem permissão para acessar o recurso.
+    C: Os métodos PUT e DELETE são idempotentes, e o código 201 indica que um recurso foi criado.
+    D: A arquitetura REST exige que o servidor mantenha a sessão do cliente entre as requisições.
+  gab: C
+  com: PUT e DELETE são idempotentes (o efeito de várias chamadas iguais é o mesmo de uma). 201 Created. POST não é idempotente (A errada). 401 = não autenticado; autenticado sem permissão é 403 (B errada). REST é stateless (D errada).
+- mat: ESP
+  tema: FastAPI e Pydantic
+  enunciado: |-
+    Considere o trecho em FastAPI:
+
+    ```python
+    from fastapi import FastAPI
+    from pydantic import BaseModel
+
+    app = FastAPI()
+
+    class Aluno(BaseModel):
+        nome: str
+        idade: int
+
+    @app.post("/alunos")
+    def criar(aluno: Aluno, notificar: bool = False):
+        return {"nome": aluno.nome, "notificar": notificar}
+    ```
+
+    Sobre esse código, assinale a alternativa correta.
+  alt:
+    A: '`aluno` será lido da query string e `notificar` do corpo da requisição.'
+    B: O FastAPI é um framework WSGI e, por isso, só pode ser executado com Gunicorn.
+    C: A documentação interativa precisa ser escrita manualmente em um arquivo YAML para que o endpoint apareça em /docs.
+    D: 'Se o corpo JSON enviado for `{"nome": "Ana", "idade": "vinte"}`, a API responde com status 422.'
+  gab: D
+  com: Parâmetros cujo tipo é um modelo Pydantic são lidos do corpo; tipos simples não declarados no path viram query parameters (A invertida). ‘vinte’ não converte para int → erro de validação → 422 Unprocessable Entity. A documentação OpenAPI é gerada automaticamente em /docs (C errada). FastAPI é ASGI e roda tipicamente com Uvicorn (B errada).
+- mat: ESP
+  tema: Django
+  enunciado: |-
+    Sobre o framework Django, analise as assertivas:
+
+    I. No padrão MVT, a View do Django contém a lógica que trata a requisição e corresponde, em grande parte, ao papel do Controller no MVC.
+
+    II. O comando `python manage.py makemigrations` aplica as migrações pendentes ao banco de dados.
+
+    III. `select_related` e `prefetch_related` são recursos do ORM que ajudam a evitar o problema de consultas N+1.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas I e III.
+    C: Apenas II e III.
+    D: I, II e III.
+  gab: B
+  com: 'I e III corretas. II errada: `makemigrations` gera os arquivos de migração a partir das mudanças nos models; quem aplica ao banco é `python manage.py migrate`.'
+- mat: ESP
+  tema: SQL
+  enunciado: |-
+    Considere a tabela `matricula(id, aluno, curso, nota)` com os registros: (1, ‘Ana’, ‘ADS’, 8), (2, ‘Bia’, ‘ADS’, NULL), (3, ‘Caio’, ‘ADS’, 6), (4, ‘Davi’, ‘TI’, 9). Qual é o resultado da consulta abaixo?
+
+    ```sql
+    SELECT curso, COUNT(*) AS q, COUNT(nota) AS n, AVG(nota) AS m
+    FROM matricula
+    GROUP BY curso
+    HAVING COUNT(*) > 1;
+    ```
+  alt:
+    A: ADS | 3 | 3 | 4.67
+    B: ADS | 3 | 2 | 7.0
+    C: ADS | 2 | 2 | 7.0 e TI | 1 | 1 | 9.0
+    D: ADS | 3 | 2 | 4.67
+  gab: B
+  com: 'COUNT(*) conta todas as linhas do grupo (3 em ADS); COUNT(nota) ignora NULL (2); AVG ignora NULL: (8 + 6) / 2 = 7. O HAVING elimina o grupo TI, que tem só 1 linha.'
+- mat: ESP
+  tema: Normalização
+  enunciado: 'A tabela `ITEM_PEDIDO(num_pedido, cod_produto, quantidade, nome_produto)` tem chave primária composta (num\_pedido, cod\_produto). O atributo `nome_produto` depende apenas de `cod_produto`. Essa tabela viola a:'
+  alt:
+    A: Primeira Forma Normal, pois possui atributo multivalorado.
+    B: Forma Normal de Boyce-Codd, mas atende à Terceira Forma Normal.
+    C: Terceira Forma Normal, pois há dependência transitiva entre atributos chave.
+    D: Segunda Forma Normal, pois há dependência parcial de um atributo não chave em relação a parte da chave primária.
+  gab: D
+  com: Dependência funcional de parte de uma chave composta (cod\_produto → nome\_produto) é dependência parcial, o que viola a 2FN. A solução é levar nome\_produto para a tabela PRODUTO. Dependência transitiva (3FN) ocorre entre atributos NÃO chave.
+- mat: ESP
+  tema: Scrum
+  enunciado: De acordo com o Guia do Scrum (2020), assinale a alternativa correta.
+  alt:
+    A: A Sprint Retrospective tem duração máxima de 4 horas para uma Sprint de um mês e é o momento de apresentar o incremento aos stakeholders.
+    B: O Product Owner é responsável pelo Sprint Backlog, e o Scrum Master é responsável pelo Product Backlog.
+    C: O compromisso do Product Backlog é a Meta do Produto, o do Sprint Backlog é a Meta da Sprint e o do Incremento é a Definição de Pronto.
+    D: O Daily Scrum é um evento de 15 minutos obrigatório para o Product Owner e o Scrum Master, que relatam o andamento aos Developers.
+  gab: C
+  com: Os três compromissos do Guia 2020. A Retrospective tem até 3 horas e trata de melhorias de processo; apresentar o incremento é na Sprint Review (até 4 horas) — A errada. Os Developers são responsáveis pelo Sprint Backlog e o PO pelo Product Backlog — B errada. O Daily Scrum é um evento para os Developers — D errada.
+- mat: ESP
+  tema: Testes – pytest
+  enunciado: Sobre testes automatizados em Python, assinale a alternativa INCORRETA.
+  alt:
+    A: No pytest, fixtures são declaradas com o decorator `@pytest.fixture` e injetadas nos testes pelo nome do parâmetro.
+    B: '`@pytest.mark.parametrize` permite executar a mesma função de teste com diferentes conjuntos de argumentos.'
+    C: No unittest, o método `setUp` é executado uma única vez para toda a classe de testes, antes do primeiro teste.
+    D: No TDD, o ciclo é escrever um teste que falha, escrever o código mínimo para passar e, por fim, refatorar.
+  gab: C
+  com: '`setUp` é executado antes de CADA método de teste. O método executado uma vez por classe é o classmethod `setUpClass`. As demais afirmações estão corretas.'
+- mat: ESP
+  tema: Git
+  enunciado: 'Um desenvolvedor fez um commit, percebeu que esqueceu de incluir um arquivo e quer adicioná-lo ao **mesmo commit**, que ainda não foi enviado ao repositório remoto. A sequência adequada é:'
+  alt:
+    A: '`git add arquivo` e `git commit --amend`'
+    B: '`git revert HEAD` e `git push`'
+    C: '`git reset --hard HEAD~1` e `git add arquivo`'
+    D: '`git stash` e `git merge`'
+  gab: A
+  com: '`--amend` refaz o último commit incluindo o que está no stage (refazer o último commit caiu no IFC 2026). `revert` cria um novo commit que desfaz outro; `reset --hard` descartaria as alterações do commit e do diretório de trabalho.'
+- mat: ESP
+  tema: Segurança – JWT
+  enunciado: Sobre JSON Web Tokens (JWT), assinale a alternativa correta.
+  alt:
+    A: O payload de um JWT assinado com HS256 é criptografado, por isso pode conter senhas com segurança.
+    B: A claim `exp` indica o emissor do token.
+    C: O algoritmo RS256 utiliza a mesma chave secreta para assinar e para verificar o token.
+    D: Um JWT é formado por três partes codificadas em Base64URL — cabeçalho, payload e assinatura — e a assinatura permite verificar a integridade do token.
+  gab: D
+  com: 'O payload é apenas codificado (Base64URL), não criptografado; qualquer um pode lê-lo (A errada). RS256 é assimétrico: assina com a chave privada e verifica com a pública; HS256 é que usa segredo compartilhado (C errada). `exp` é a expiração; o emissor é `iss` (B errada).'
+- mat: ESP
+  tema: Segurança – OWASP / OAuth2
+  enunciado: |-
+    Analise as assertivas sobre segurança em aplicações web:
+
+    I. Consultas parametrizadas e o uso correto de ORMs são medidas eficazes contra injeção de SQL.
+
+    II. O OAuth 2.0 é essencialmente um protocolo de autorização; a camada de autenticação padronizada sobre ele é o OpenID Connect.
+
+    III. Armazenar senhas com hash MD5 sem sal é considerado prática adequada, desde que o banco de dados tenha acesso restrito.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas I e II.
+    C: Apenas II e III.
+    D: I, II e III.
+  gab: B
+  com: 'I e II corretas. III errada: senhas devem usar funções de hash lentas e com sal, como bcrypt, scrypt, Argon2 ou PBKDF2; MD5 é rápido e quebrável, o que caracteriza falha criptográfica (OWASP).'
+- mat: ESP
+  tema: Docker
+  enunciado: Sobre Docker, assinale a alternativa correta.
+  alt:
+    A: Um contêiner inclui um sistema operacional completo com kernel próprio, como uma máquina virtual.
+    B: No comando `docker run -p 8080:80 nginx`, a porta 80 do host é mapeada para a porta 8080 do contêiner.
+    C: A instrução `EXPOSE` no Dockerfile publica automaticamente a porta no host, dispensando o parâmetro `-p`.
+    D: A instrução `RUN` é executada durante a construção da imagem, enquanto `CMD` define o comando padrão executado quando o contêiner é iniciado.
+  gab: D
+  com: 'Contêineres compartilham o kernel do host (A errada). O formato é `-p HOST:CONTÊINER`: a 8080 do host vai para a 80 do contêiner (B invertida). EXPOSE só documenta a porta (C errada).'
+- mat: ESP
+  tema: Linux e WSGI/ASGI
+  enunciado: Em um servidor Linux, uma aplicação FastAPI roda com Uvicorn na porta 8000, atrás do Nginx. Sobre esse cenário, assinale a alternativa correta.
+  alt:
+    A: O Nginx atua como proxy reverso, podendo encaminhar as requisições com a diretiva `proxy_pass` e servir arquivos estáticos.
+    B: O Uvicorn é um servidor WSGI, incompatível com aplicações assíncronas.
+    C: O comando `chmod 644 app.sh` dá permissão de execução ao dono do arquivo.
+    D: O comando `systemctl enable nginx` interrompe imediatamente o serviço e impede que ele inicie no boot.
+  gab: A
+  com: Nginx como proxy reverso com `proxy_pass`. Uvicorn é ASGI (B errada). 644 = `rw-r--r--`, sem execução (C errada); seria 755 ou 744. `enable` configura o serviço para iniciar no boot (D errada; parar é `stop`, desabilitar no boot é `disable`).
+- mat: ESP
+  tema: CI/CD e LGPD
+  enunciado: |-
+    Considere as afirmações:
+
+    I. Na entrega contínua (continuous delivery), o software está sempre em condições de ser implantado, mas a liberação em produção pode depender de aprovação manual.
+
+    II. Na implantação contínua (continuous deployment), toda alteração aprovada no pipeline é implantada automaticamente em produção.
+
+    III. Segundo a LGPD, dados biométricos e dados referentes à saúde são considerados dados pessoais sensíveis.
+
+    Quais estão corretas?
+  alt:
+    A: Apenas I.
+    B: Apenas I e II.
+    C: Apenas II e III.
+    D: I, II e III.
+  gab: D
+  com: 'I e II descrevem corretamente a diferença entre continuous delivery e continuous deployment (cobrada no IF Sertão-PE 2025). III: art. 5º, II, da LGPD.'
