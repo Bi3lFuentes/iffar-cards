@@ -1,4 +1,4 @@
-name: Publicar no GitHub Pages
+name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  publicar:
+  deploy:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
