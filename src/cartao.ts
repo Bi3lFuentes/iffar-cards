@@ -6,7 +6,14 @@ import { esc, md } from './html.ts';
 import { textoBase } from './pergunta.ts';
 import type { Card, Nota } from './tipos.ts';
 
-const NOTAS: [Nota, string][] = [[1, 'Errei'], [2, 'Difícil'], [3, 'Bom'], [4, 'Fácil']];
+const NOTAS: [Nota, string, string][] = [
+  [1, 'Errei', 'não lembrei ou lembrei errado'],
+  [2, 'Difícil', 'acertei, mas com esforço'],
+  [3, 'Acertei', 'lembrei bem'],
+  [4, 'Fácil', 'lembrei na hora'],
+];
+/** Nas primeiras revisões a tela explica os botões; depois sai do caminho. */
+const APRENDENDO_A_USAR = 10;
 
 export class SessaoCards {
   verso = false;
@@ -76,13 +83,16 @@ export class SessaoCards {
         ${origem ? textoBase(this.e, origem, false) : ''}
         <div class="frente md" id="foco" tabindex="-1">${md(c.frente)}</div>
         ${this.verso ? `<div class="verso md">${md(c.verso)}</div>
-          <p class="acoes"><button class="link" data-acao="editar" data-v="cards:${esc(c.id)}">Editar</button><button class="link" data-acao="suspender" data-v="${esc(c.id)}">Suspender</button></p>` : ''}
+          ${this.e.revisoes.length < APRENDENDO_A_USAR ? `<div class="ajuda"><b>Compare com o que você pensou e escolha:</b>
+            <ul>${NOTAS.map(([, nome, quando]) => `<li><b>${nome}</b>: ${quando}</li>`).join('')}</ul>
+            <p>Embaixo de cada botão está em quanto tempo o card volta.</p></div>` : ''}
+          <p class="acoes discretas"><button class="link" data-acao="editar" data-v="cards:${esc(c.id)}">Editar</button><button class="link" data-acao="suspender" data-v="${esc(c.id)}">Não mostrar mais</button></p>` : ''}
       </article>
       <div class="rodape">
         ${p
-          ? `<div class="notas" role="group" aria-label="Como foi?">${NOTAS.map(([n, nome]) =>
-              `<button class="nota n${n}" data-acao="nota" data-v="${n}"><b>${nome}</b><small>${p[n]}</small></button>`).join('')}</div>`
-          : '<button class="principal" data-acao="virar">Mostrar resposta</button>'}
+          ? `<p class="pergunta" id="como-foi">Você lembrou a resposta?</p><div class="notas" role="group" aria-labelledby="como-foi">${NOTAS.map(([n, nome]) =>
+              `<button class="nota n${n}" data-acao="nota" data-v="${n}"><b>${nome}</b><small>em ${p[n]}</small></button>`).join('')}</div>`
+          : '<p class="pergunta">Responda de cabeça antes de ver</p><button class="principal" data-acao="virar">Mostrar resposta</button>'}
       </div>`;
   }
 }

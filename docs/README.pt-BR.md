@@ -66,7 +66,7 @@ Nenhum gabarito mudou.
 ## O que o app faz
 
 - **Início:** fila do dia, calendário de dias estudados e avisos (cards atrasados, simulado em andamento, backup com mais de 7 dias).
-- **Cards:** revisão com FSRS, desfazer, criar, editar, suspender, excluir e procurar.
+- **Cards:** revisão com FSRS, desfazer, criar, editar, tirar da fila, excluir e procurar.
 - **Questões:** treino por matéria, assunto e situação. Um erro vira card, que entra na fila de amanhã.
 - **Simulado:** os 3 prontos na ordem original ou um sorteado (10 POR + 15 LEG + 25 ESP), com 3h30, grade e marcação para revisar. A correção confere os 50 pontos e os mínimos 2/2/5.
 - **Estatísticas:** acerto por matéria e assunto, do pior para o melhor, e histórico dos simulados.

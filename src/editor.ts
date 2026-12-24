@@ -85,7 +85,7 @@ export class Editor {
         <fieldset class="segmentos"><legend>Matéria</legend>${MATERIAS.map((m) => `<label class="${c.mat === m ? 'ativa' : ''}"><input type="radio" class="so-leitor" name="mat" data-campo="mat" value="${m}" ${c.mat === m ? 'checked' : ''}>${m === 'POR' ? 'Português' : NOME_MATERIA[m]}</label>`).join('')}</fieldset>
         <label class="campo"><span>Assunto</span><select id="ed-tema" data-campo="tema">${temas.map((t) => `<option ${t === c.tema ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>
       </form>
-      ${id ? `<p class="acoes">${card ? `<button class="link" data-acao="suspender" data-v="${esc(id)}">${card.suspenso ? 'Reativar card' : 'Suspender card'}</button>` : ''}
+      ${id ? `<p class="acoes">${card ? `<button class="link" data-acao="suspender" data-v="${esc(id)}">${card.suspenso ? 'Voltar a mostrar' : 'Não mostrar mais'}</button>` : ''}
         ${this.confirmar
           ? '<span>Excluir de vez?</span><button class="link" data-acao="cancelar">Não</button><button class="link perigo" data-acao="excluir">Excluir</button>'
           : '<button class="link perigo" data-acao="confirmar">Excluir</button>'}</p>` : ''}
@@ -107,7 +107,7 @@ export class Lista {
   resultados(): string {
     const palavras = busca(this.termo).split(' ').filter(Boolean);
     const itens = this.tipo === 'cards'
-      ? [...this.e.cards.values()].map((c) => ({ id: c.id, titulo: c.frente, tema: c.tema, tudo: `${c.frente} ${c.verso} ${c.tema}`, extra: c.suspenso ? 'Suspenso' : ehNovo(c) ? 'Novo' : `Volta em ${new Date(c.vence).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' })}`, ordem: c.ordem }))
+      ? [...this.e.cards.values()].map((c) => ({ id: c.id, titulo: c.frente, tema: c.tema, tudo: `${c.frente} ${c.verso} ${c.tema}`, extra: c.suspenso ? 'Fora da fila' : ehNovo(c) ? 'Novo' : `Volta em ${new Date(c.vence).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' })}`, ordem: c.ordem }))
       : this.e.questoes.map((q, i) => ({ id: q.id, titulo: q.enunciado, tema: q.tema, tudo: `${q.enunciado} ${Object.values(q.alt).join(' ')} ${q.tema}`, extra: q.fonte === 'manual' ? 'Minha' : nomeFonte(q.fonte), ordem: i }));
     const achados = itens.filter((i) => { const t = busca(i.tudo); return palavras.every((p) => t.includes(p)); }).sort((a, b) => a.ordem - b.ordem);
     if (!achados.length) return '<p class="nota-texto">Nada encontrado.</p>';

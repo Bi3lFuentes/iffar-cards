@@ -94,7 +94,7 @@ function estudarHtml(): string {
     if (corpo) {
       const f = s.cards.fila();
       const faltam = f.vencidos.length + f.novos.length + f.aguardando.length;
-      return barra(plural(faltam, 'card', 'cards'), s.cards.quantas, s.cards.quantas + faltam, botaoDesfazer(s.cards)) + corpo;
+      return barra(`${faltam === 1 ? 'Falta' : 'Faltam'} ${plural(faltam, 'card', 'cards')}`, s.cards.quantas, s.cards.quantas + faltam, botaoDesfazer(s.cards)) + corpo;
     }
     s.perguntas = new SessaoQuestoes(e, questoesDeHoje(e).fila);
   }
@@ -254,7 +254,7 @@ async function agir(acao: string, v: string): Promise<void> {
     case 'suspender': {
       const c = e.cards.get(v)!;
       await salvarCard(e, { ...c, suspenso: !c.suspenso });
-      avisar(c.suspenso ? 'Card de volta à fila.' : 'Card suspenso. Para reativar, abra-o em Procurar.');
+      avisar(c.suspenso ? 'Card de volta à fila.' : 'Este card não aparece mais. Para trazer de volta, abra-o em Cards, Procurar.');
       return desenhar(tela === 'editor' ? false : 'foco');
     }
 
